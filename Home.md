@@ -12,4 +12,4 @@ _Greene et al_
 
 ### Notes:
 
-Pangloss is in pre-alpha development. Many the questions we are asking are of the form "should we continue with this project?"! 
+Pangloss is in pre-alpha development. Many of the questions we are asking are of the form "should we continue with this project?"! 
