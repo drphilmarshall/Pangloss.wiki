@@ -1,6 +1,3 @@
-"Reconstructing Every Galaxy - Is It Worth It, for Lens Cosmography?" 
-_Collett et al_
-
 "How much of the total external convergence comes from visible galaxies" (as a
 function of magnitude cut)
 
