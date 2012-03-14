@@ -10,10 +10,7 @@ _Collett et al_
 "Beyond Number Counts - Increased Accuracy in Lens Cosmography"
 _Greene et al_
 
-###
-***
-
-"Reconstructing Every Galaxy - Is It Worth It, for Lens Cosmography?" 
+# "Reconstructing Every Galaxy - Is It Worth It, for Lens Cosmography?" 
 _Collett et al_
 
 "How much of the total external convergence comes from visible galaxies" (as a
