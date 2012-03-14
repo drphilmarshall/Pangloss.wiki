@@ -4,7 +4,7 @@ The goal of the Pangloss project is to understand, model and account for the mas
 
 ### Current projects:
 
-"Reconstructing Every Galaxy - Is It Worth It, for Lens Cosmography?" 
+https://github.com/drphilmarshall/Pangloss/wiki/%22Reconstructing-Every-Galaxy---Is-It-Worth-It,-for-Lens-Cosmography%3F%22["Reconstructing Every Galaxy - Is It Worth It, for Lens Cosmography?" ]
 _Collett et al_
 
 "Beyond Number Counts - Increased Accuracy in Lens Cosmography"
