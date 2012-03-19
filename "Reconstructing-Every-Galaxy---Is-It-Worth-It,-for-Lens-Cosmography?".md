@@ -5,7 +5,8 @@ function of magnitude cut)
 the the galaxies nearest the LoS)
 
 "How many galaxies account for 50, and 95% of the convergence on a typical line of
-sight"
+sight" (Subquestion "How far from the line of sight do we need to include")
+
 
 "How similar are Kappa_Keeton (as given in Keeton 2003 ApJ,584,664K) and Kappa_Hilbert (as derived from ray tracing)"
 
