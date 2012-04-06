@@ -8,7 +8,7 @@ The way to download the code is by forking the git repository into an independen
 
 ## License
 
-We distribute the Pangloss code under the GNU general public license (see the COPYING file in the code repository), with the following additional recommendation that if you are working with the code, that you keep in touch.
+We distribute the Pangloss code under the GNU general public license (see the LICENSE file in the code repository), with the following additional recommendation that if you are working with the code, that you keep in touch.
 
 ## Dependencies
 
