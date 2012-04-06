@@ -1,8 +1,8 @@
-*"Reconstructing Every Galaxy - Is It Worth It, for Lens Cosmography?"*
+# Reconstructing Every Galaxy - Is It Worth It, for Lens Cosmography?
 
 Active developers: Tom, Phil supported by Stefan
 
-*Questions:*
+***Questions:***
 
 * How much of the total external convergence comes from visible galaxies? How does this change as a function of magnitude cut?
 * Where are the most important galaxies? Do the massive galaxies dominate, or is it the the galaxies nearest the LoS, or some combination?
@@ -10,6 +10,6 @@ Active developers: Tom, Phil supported by Stefan
 * Can the Hilbert (ray-traced) convergence be recovered by halo model lightcone reconstruction? With what scatter and bias? Which recipes are the dominant sources of these uncertainties?
 
 
-*Progress:*
+***Progress:***
 
 
