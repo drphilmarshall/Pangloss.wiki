@@ -4,11 +4,16 @@ We are developing open source software to infer the gravitational lensing effect
 
 ## Download
 
-The way to download the code is by forking the git repository into an independent branch that you own. You will then be able to edit the code on your local machine. You will also be able to request to submit your changes back to the central archive. For such pull requests to be considered, we require an introduction! While the code is freely available to download at any time, we'd like to know if you are using it - especially if you plan on making useful modifications to it. If you do want to work with the code, we ask you to send email to the Pangloss community email list introducing yourself. (Don't forget to include your github username!)
+There are two ways to download the code, one for close collaborators and one for the rest of the world. 
+* Close collaborators: Send email to Phil asking to become a collaborator, with read+write access. 
+* Everyone else: Fork the git repository into an independent branch that you own. 
+In either case you will need to clone the repository onto your local machine (it's worth setting up github with your ssh keys at this point). You will then be able to edit the code on your local machine. You will also be able to request to submit your changes back to the central archive. Close collaborators will be able to push directly (making collaboration fast). The github help is very well written, and does not take long to work through. 
+
+Everyone else will be able to submit pull requests for consideration. For these to be considered, we'd like you to introduce yourselves! While the code is freely available to download at any time, we'd like to know if you are using it - especially if you plan on making useful modifications to it. If you do want to work with the code, we ask you to send email to the Pangloss community email list introducing yourself. (Don't forget to include your github username!)
 
 ## License
 
-We distribute the Pangloss code under the GNU general public license (see the LICENSE file in the code repository), with the following additional recommendation that if you are working with the code, that you keep in touch.
+We distribute the Pangloss code under the GNU general public license (see the LICENSE file in the code repository), with the following additional recommendation that if you are working with the code, that you keep in touch. Note that providing a license is not the same as providing a warranty: while trying our best, we can't guarantee successful code.
 
 ## Dependencies
 
