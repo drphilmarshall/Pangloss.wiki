@@ -1,10 +1,10 @@
 # Accessing the Pangloss Code
 
-We are developing open source software to infer the gravitational lensing effects of mass along the line of sight to interesting objects in the Universe. The code is currently in an 'alpha' state. It is nevertheless freely available, but we do ask that you follow the guidelines on this page before forking or downloading it.
+We are developing open source software to infer the gravitational lensing effects of mass along the line of sight to interesting objects in the Universe. The code is currently in an 'alpha' state. It is nevertheless freely available, but we do ask that you follow the guidelines on this page before you download it.
 
 ## Download
 
-The way to download the code is by forking the git repository into an independent branch that you own. You will then be able to edit the code on your local machine, and also request to submit your changes back to the central archive - for which an introduction is required. While the code is freely available to download at any time, we'd like to know if you are using it - especially if you plan on making useful modifications to it! If you do want to submit a pull request, we ask you to join the Pangloss community email list and introduce yourself (including your github username!)
+The way to download the code is by forking the git repository into an independent branch that you own. You will then be able to edit the code on your local machine. You will also be able to request to submit your changes back to the central archive. For such pull requests to be considered, we require an introduction! While the code is freely available to download at any time, we'd like to know if you are using it - especially if you plan on making useful modifications to it. If you do want to work with the code, we ask you to send email to the Pangloss community email list introducing yourself. (Don't forget to include your github username!)
 
 ## License
 
