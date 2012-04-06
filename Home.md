@@ -5,16 +5,16 @@ The goal of the Pangloss project is to understand, model and account for the mas
 ## News:
 
 * lightcone.py enables galaxy catalogs to be read in, a lightcone to be defined, and estimates of all the mass within that cone to be made. We are interested in how accurate halo mass assignment recipes can be - and if Stefan's ray-traced convergence values can be recovered.
-* kappamap.py allows one of Stefan's convergence maps to be read in and queried. This code needs https://github.com/drphilmarshall/Pangloss/wiki/Convergence-Maps[checking...] 
+* kappamap.py allows one of Stefan's convergence maps to be read in and queried. This code needs [checking...](https://github.com/drphilmarshall/Pangloss/wiki/Convergence-Maps) 
 
 ## Current projects:
 
 Follow the links to see the latest progress from the two active teams:
 
-https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction["Reconstructing Every Galaxy - Is It Worth It, for Lens Cosmography?"]
+["Reconstructing Every Galaxy - Is It Worth It, for Lens Cosmography?"](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction)
 _Collett et al_
 
-https://github.com/drphilmarshall/Pangloss/wiki/NumberCounts["Beyond Number Counts - Increased Accuracy in Lens Cosmography"]
+["Beyond Number Counts - Increased Accuracy in Lens Cosmography"](https://github.com/drphilmarshall/Pangloss/wiki/NumberCounts)
 _Greene et al_
 
 ## Notes:
