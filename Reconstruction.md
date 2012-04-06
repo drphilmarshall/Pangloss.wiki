@@ -1,6 +1,6 @@
 # Reconstructing Every Galaxy - Is It Worth It, for Lens Cosmography?
 
-Active developers: Tom, Phil supported by Stefan
+Active investigators: Tom, Phil supported by Stefan
 
 ## Questions:
 
