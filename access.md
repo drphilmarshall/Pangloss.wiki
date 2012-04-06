@@ -1,6 +1,6 @@
 # Accessing the Pangloss Code
 
-We are developing open source software to infer the gravitational lensing effects of mass along the line of sight to interesting objects in the Universe. The code is currently in an 'alpha' state. It is nevertheless freely available, but we do ask that you follow the guidelines on this page before you download it.
+We are developing open source software to infer the gravitational lensing effects of mass along the line of sight to interesting objects in the Universe. The code is currently in a 'pre-alpha' state. It is nevertheless freely available, but we do ask that you follow the guidelines on this page before you download it.
 
 ## Download
 
