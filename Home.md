@@ -22,4 +22,5 @@ _Greene et al_
 
 ## Notes:
 
-Pangloss is in pre-alpha development. Many of the questions we are asking are of the form "should we continue with this project?"!  However, if you do want to see what we are doing, and play around with the code, you should read the [code access notes here](https://github.com/drphilmarshall/Pangloss/wiki/Access)
+Pangloss is in pre-alpha development. Many of the questions we are asking are of the form "should we continue with this project?"!  However, if you do want to see what we are doing, and play around with the code, you should read the [code access notes here](https://github.com/drphilmarshall/Pangloss/wiki/Access). All the files in the Pangloss module and on this wiki are copyright by the authors (grammar?).
+
