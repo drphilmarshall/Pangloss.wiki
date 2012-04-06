@@ -19,4 +19,4 @@ _Greene et al_
 
 *Notes:*
 
-Pangloss is in pre-alpha development. Many of the questions we are asking are of the form "should we continue with this project?"!  To play with the code, fork it using the button above - if you make useful modifications, you can submit a pull request to have them assimilated into the codebase, or you can ask to become a collaborator on the project so you can just push away. 
+Pangloss is in pre-alpha development. Many of the questions we are asking are of the form "should we continue with this project?"!  To play with the code, fork it using the button above - if you make useful modifications, you can submit a pull request to have them assimilated into the codebase, or you can ask to become a collaborator on the project so you can just push away. The core development team are collaborators, so that they can edit this wiki.
