@@ -5,7 +5,7 @@ The goal of the Pangloss project is to understand, model and account for the mas
 *News:*
 
 * lightcone.py enables galaxy catalogs to be read in, a lightcone to be defined, and estimates of all the mass within that cone to be made. We are interested in how accurate halo mass assignment recipes can be - and if Stefan's ray-traced convergence values can be recovered.
-* kappamap.py allows one of Stefan's convergence maps to be read in and queried. This code needs https://github.com/drphilmarshall/Pangloss/wiki/KappaMaps[checking] 
+* kappamap.py allows one of Stefan's convergence maps to be read in and queried. This code needs https://github.com/drphilmarshall/Pangloss/wiki/Convergence-Maps[checking...] 
 
 *Current projects:*
 
