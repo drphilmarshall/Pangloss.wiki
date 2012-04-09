@@ -16,7 +16,7 @@ We have written code to drill out a cone around any point in Stefan's lightcone 
 
 I (TC) am also worried about the validity of angular diameter distances (that go into the Keeton approximation) in an inhomogeneous lightcone.
 
-Below are two simple plots, showing a randomly selected line of sight. Kappa_keeton = 0.11 is fairly high, but because we can't subtract the smooth component, this line of sight is particularly atypical.
+Below are two simple plots, showing a randomly selected line of sight. Kappa_keeton = 0.11 is fairly high, but because we can't subtract the smooth component this line of sight isn't particularly atypical.
 
 (Top) A view of all the galaxies in a cone, radius 5 arcseconds. Each yellow circle represents a galaxy, with area proportional to r band flux. (Bottom) The same, but now in the y-redshift plane, and with black circles under plotted, area proportional to subhalo mass.
 ![view](http://www.ast.cam.ac.uk/~tcollett/view_of_a_lightcone.png)
