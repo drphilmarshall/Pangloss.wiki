@@ -12,21 +12,24 @@ Active investigators: Tom, Phil supported by Stefan
 
 
 ## Progress:
-We have written code to drill out a cone around any point in Stefan's lightcone files. We can calculate Kappa_keeton (a scheme for combining kappas and gammas at different redshifts) for every halo, assuming an NFW profile, and inferring a concentration parameter. We cannot correctly subtract the Kappa expected from a smooth component, as we don't know how much of the MS matter is not in the catalogs.
 
-I (TC) am also worried about the validity of angular diameter distances (that go into the Keeton approximation) in an inhomogeneous lightcone.
+TC, PJM 2012-03-10
 
-Below are two simple plots, showing a randomly selected line of sight. Kappa_keeton = 0.11 is fairly high, but because we can't subtract the smooth component this line of sight isn't particularly atypical.
+We have written code to drill out a lightcone around any point in one of Stefan's halo catalogs. We can calculate kappa_keeton (a scheme for combining the contribution to kappa and gamma from halos at different redshifts) for every halo, assuming an NFW profile, and a concentration-mass relation. 
 
-(Top) A view of all the galaxies in a cone, radius 5 arcseconds. Each yellow circle represents a galaxy, with area proportional to r band flux. (Bottom) The same, but now in the y-redshift plane, and with black circles under plotted, area proportional to subhalo mass.
+We don't yet include stellar mass. We cannot correctly account for the kappa expected from a smooth component, as we don't know how much of the MS matter is not held in the halos in the catalogs, and we are also worried about the validity of angular diameter distances (that go into the Keeton approximation) in such an inhomogeneous lightcone.
+
+Below are two simple plots, showing the contents and lensing effect in a randomly selected line of sight. The kappa_keeton = 0.11 in this lightcone is fairly high, but it isn't particularly atypical. We expect these simple kappa estimates to be biased high, since we don't subtract the smooth component implied by our choice of cosmological matter density used in the distance estimates.
+
 ![view](http://www.ast.cam.ac.uk/~tcollett/view_of_a_lightcone.png)
+Figure 1. Top: A view of all the galaxies in a cone, radius 5 arcseconds. Each yellow circle represents a galaxy, with area proportional to r band flux. Bottom: The same, but now in the y-redshift plane, and with black circles under plotted, area proportional to subhalo mass.
 
-(Top) The growth of kappa_keeton as a function of distance from the line of sight, including all the galaxies in the above cone. This is assuming z_l =0.6 and z_s =2.0. (Bottom) Redshift vs line of sight distance. Each yellow circle represents a galaxy, with area proportional to r band flux, and the red cicles represent the contribution to kappa_keeton from each galaxy (red circles are underplotted, so most are too small to see). The vertical lines are the lens and source planes.
 ![keeton cont](http://www.ast.cam.ac.uk/~tcollett/curve_of_growth.png)
+Figure 2. Top: The growth of kappa_keeton as a function of distance from the line of sight, including all the galaxies in the above cone. This is assuming z_l =0.6 and z_s =2.0. Bottom: lightcone contents, plotted in redshift and radial distance from the line of sight. Each yellow circle represents a galaxy, with area proportional to r band flux; the red circles represent the contribution to kappa_keeton from each galaxy. (The red circles are underplotted, so most are too small to see.) The vertical lines show the lens and source plane redshifts used in the convergence calculation.
 
 Notes:
-The growth curve keeps increasing with radius - this is due to our inability to subtract the smooth component - at large r scales this should be asymptoting.
+The growth curve keeps increasing with radius - this is due to our inability to subtract the smooth component - at large radii this should be asymptoting.
 
-The kappa contribution is dominated by a few objects: If we reconstruct their properties well enough then we can pin down the kappa_total, but get them slightly wrong and we'll reconstruct the wrong kappa_total. 
+The kappa contribution is dominated by a few objects: presumably if we reconstruct their properties well then we will be able to pin down the kappa_total.  
 
-If a halo isn't close to the line of sight or it isn't close to the lens plane, it needs to be huge to have a significant contribution to kappa_tot
+As expected, if a halo isn't close to the line of sight or it isn't close to the lens plane, it needs to be huge to have a significant contribution to kappa_tot. 
