@@ -32,4 +32,4 @@ As expected, if a halo isn't close to the line of sight or it isn't close to the
 ***
 Finally, a distribution of kappa_keetons:
 ![Keeton_distribution](http://www.ast.cam.ac.uk/~tcollett/Kappa_keeton_distribution.png)
-Figure 3. Kappa_Keeton distribution for 1000 lines of sight, out to a radius of 5 arcmins. Because of the smooth component the horizontal position of our distribution is bogus, but promisingly the shape is similar to the figure in suyu et al. (z_lens = 0.6+/-0.05, zs = 1.4)
+Figure 3. Kappa_Keeton distribution for 1000 lines of sight, out to a radius of 5 arcmins, z_lens = 0.6+/-0.02, zs = 1.4. Because of the smooth component the horizontal position of our distribution is bogus, but promisingly the shape is similar to the figure in Suyu et al. 
