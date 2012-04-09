@@ -28,3 +28,5 @@ Notes:
 The growth curve keeps increasing with radius - this is due to our inability to subtract the smooth component - at large r scales this should be asymptoting.
 
 The kappa contribution is dominated by a few objects: If we reconstruct their properties well enough then we can pin down the kappa_total, but get them slightly wrong and we'll reconstruct the wrong kappa_total. 
+
+If a halo isn't close to the line of sight or it isn't close to the lens plane, it needs to be huge to have a significant contribution to kappa_tot
