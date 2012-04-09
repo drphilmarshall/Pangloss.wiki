@@ -15,6 +15,10 @@ Active investigators: Tom, Phil supported by Stefan
 
 TC, PJM 2012-03-10
 
+[Read more...](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction-Progress-2012-04-10)
+
+
+
 We have written code to drill out a lightcone around any point in one of Stefan's halo catalogs. We can calculate kappa_keeton (a scheme for combining the contribution to kappa and gamma from halos at different redshifts) for every halo, assuming an NFW profile, and a concentration-mass relation. 
 
 We don't yet include stellar mass. We cannot correctly account for the kappa expected from a smooth component, as we don't know how much of the MS matter is not held in the halos in the catalogs, and we are also worried about the validity of angular diameter distances (that go into the Keeton approximation) in such an inhomogeneous lightcone.
