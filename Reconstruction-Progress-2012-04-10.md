@@ -21,6 +21,6 @@ Figure 2. Top: The growth of kappa_keeton as a function of distance from the lin
 Notes:
 The growth curve keeps increasing with radius - this is due to our inability to subtract the smooth component - at large radii this should be asymptoting.
 
-The kappa contribution is dominated by a few objects: presumably if we reconstruct their properties well then we will be able to pin down the kappa_total.  
+The kappa contribution is dominated by a few objects, but these are not necessarily within 45" of the LOS - objects near the lens plane ARE important. 
 
 As expected, if a halo isn't close to the line of sight or it isn't close to the lens plane, it needs to be huge to have a significant contribution to kappa_tot. 
