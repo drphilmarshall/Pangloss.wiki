@@ -22,12 +22,12 @@ Figure 1. Top: A view of all the galaxies in a cone, radius 5 arcseconds. Each y
 
 ![keeton cont](http://www.ast.cam.ac.uk/~tcollett/curve_of_growth.png)
 
-Figure 2. Top: The growth of kappa_keeton as a function of distance from the line of sight, including all the galaxies in the above cone. This is assuming z_l =0.6 and z_s =2.0. Bottom: lightcone contents, plotted in redshift and radial distance from the line of sight. Each yellow circle represents a galaxy, with area proportional to r band flux; the red circles represent the contribution to kappa_keeton from each galaxy. (The red circles are underplotted, so most are too small to see.) The vertical lines show the lens and source plane redshifts used in the convergence calculation.
+Figure 2. Top: The growth of kappa_keeton as a function of distance from the line of sight, including all the galaxies in the above cone, for a lens at z_l =0.6 and source at z_s =2.0. Bottom: lightcone contents, plotted in redshift and radial distance from the line of sight. Each galaxy is represented by a yellow circle, with area proportional to r band flux; the red circles represent the contribution to kappa_keeton from each galaxy. (The red circles are plotted underneath the yellow circles, so most are too small to see.) The vertical lines show the lens and source plane redshifts used in the convergence calculation.
 
 Notes for Figure 2:
-The growth curve keeps increasing with radius - this is due to our inability to subtract the smooth component - at large radii this should be asymptoting.
+The growth curve keeps increasing with radius - this is because we are always adding mass with more halos, without adding more void to balance it. At large radii this curve should be asymptoting.
 
-The kappa contribution is dominated by a few objects, but these are not necessarily within 45" of the LOS - objects near the lens plane ARE important. 
+The kappa contribution is dominated by a few objects, but these are not necessarily within 45" of the LOS - more distant objects do matter. Objects at redshifts near to that of the lens plane are important. 
 
 As expected, if a halo isn't close to the line of sight or it isn't close to the lens plane, it needs to be huge to have a significant contribution to kappa_tot. 
 
@@ -35,4 +35,4 @@ As expected, if a halo isn't close to the line of sight or it isn't close to the
 Finally, a distribution of kappa_keetons:
 ![Keeton_distribution](http://www.ast.cam.ac.uk/~tcollett/Kappa_keeton_distribution.png)
 
-Figure 3. Kappa_Keeton distribution for 1000 lines of sight, out to a radius of 5 arcmins, z_lens = 0.6+/-0.02, zs = 1.4. Because of the smooth component the horizontal position of our distribution is bogus, but promisingly the shape is similar to the figure in Suyu et al. 
+Figure 3. kappa_keeton distribution for 1000 randomly chosen lens galaxies, with z_l = 0.6+/-0.02 and zs = 1.4. Halos in lightcones of 5 arcmin radius from the optical axis were included. Because we are overbudgeting the mass,  the centroid of our kappa_keeton distribution is too high, but promisingly the shape is similar to the figure in Suyu et al 2010.
