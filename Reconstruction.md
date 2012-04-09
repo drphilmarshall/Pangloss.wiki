@@ -13,6 +13,6 @@ Active investigators: Tom, Phil supported by Stefan
 
 ## Progress:
 
-* **MS lightcone exploration is underway:** we have initial curves of growth and kappa PDFs, using the Keeton approximation. We see a few galaxies dominate the convergence from within 1 arcminute from the line of sight, but also significant contributions from galaxies outside this aperture. The smooth mass component and correct distances are already a concern. TC, PJM 2012-03-10
+* **MS lightcone exploration is underway:** we have initial curves of growth and kappa PDFs, using the Keeton approximation. We see a few galaxies dominate the convergence from within 1 arcminute from the line of sight, but also significant contributions from galaxies outside this aperture. The smooth mass component and correct distances are already a concern. _TC, PJM 2012-04-10_    
 [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction-Progress-2012-04-10)
 
