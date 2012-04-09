@@ -8,9 +8,9 @@ We have initial curves of growth and kappa PDFs, using the Keeton approximation.
 
 We have written code to drill out a lightcone around any point in one of Stefan's halo catalogs. We can calculate kappa_keeton (a scheme for combining the contribution to kappa and gamma from halos at different redshifts) for every halo, assuming an NFW profile, and a concentration-mass relation. 
 
-We don't yet include stellar mass. We cannot correctly account for the kappa expected from a smooth component, as we don't know how much of the MS matter is not held in the halos in the catalogs, and we are also worried about the validity of angular diameter distances (that go into the Keeton approximation) in such an inhomogeneous lightcone.
+We don't yet include stellar mass. We cannot correctly account for the kappa expected from a smooth component, as we don't know how much of the MS matter is not held in the halos in the catalogs, and we are also worried about the validity of angular diameter distances (that go into the Keeton approximation) in such an inhomogeneous lightcone. Also, note that we are not yet reconstructing mass from the galaxy photometry, but rather just exploring the lightcones' mass distributions, to try and understand the lightcone radii we will likely need, as well as the uncertainty introduced by various inferences (notably zphot and M*) and scaling relations (notably M200-c, M*-M200).
 
-Below are two simple plots, showing the contents and lensing effect in a randomly selected line of sight. The kappa_keeton = 0.11 in this lightcone is fairly high, but it isn't particularly atypical. We expect these simple kappa estimates to be biased high, since we don't subtract the smooth component implied by our choice of cosmological matter density used in the distance estimates.
+Below are two simple plots, showing the contents and lensing effect in a randomly selected line of sight. The kappa_keeton = 0.11 in this lightcone is fairly high, but it isn't particularly atypical (as we show in the third plot in this post). We expect these simple kappa estimates to be biased high, since we don't subtract the smooth component implied by our choice of cosmological matter density used in the distance estimates.
 
 ***
 
