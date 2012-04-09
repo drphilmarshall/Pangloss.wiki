@@ -1,4 +1,4 @@
-# MS lightcone exploration is underway
+# Millenium Simulation lightcone exploration is underway
 
 _TC, PJM 2012-04-10_
 
