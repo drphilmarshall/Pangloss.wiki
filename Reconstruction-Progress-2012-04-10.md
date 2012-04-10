@@ -47,7 +47,7 @@ Figure 3. kappa_keeton distribution for 1000 randomly chosen lens galaxies, with
 
 **Convergence calculation:**
 
-At the moment we are using kappakeeton, partly as a placeholder for a more accurate kappablandford - but what if kappa_keeton could be made _sufficiently accurate_?
+At the moment we are using kappakeeton, partly as a placeholder for a more accurate kappablandford - but what if kappakeeton could be made _sufficiently accurate_?
 
 * What are the correct distances to use in this calculation? eg When computing halo angular sizes, or critical densities, or beta factors... Is there a useful approximation to the full Blandford ray-tracing answer? Or should we just wait for the full formalism to be completed?
 * What should we do about the smooth component of matter (that is not included in the halos in the catalog, but is related to the matter density needed in the distance calculations)? Can we compute a kappasmooth that we can just subtract from our current kappa estimates that emulates the full treatment? This might involve the "convergence due to a uniform disk" or somesuch...
@@ -61,5 +61,5 @@ Regarding the estimation of kappa in real life, there are 2 things we'd like to 
 2. How well can we reconstruct the mass in the lightcones given observations of ugriz and position? Or in the short term, z and Mstar?
 
 * Soon we will want to compare reconstructed kappa values with true kappa values from Stefan's ray tracing (or elsewhere). How should this be done? To do: work through probability theory and derive this. Also look at distribution of (kapparec-kappatrue), and (kappakeeton - kappatrue), to start answering Q1. 
-* How much uncertainty in kappa do zerr, Mstarerr, (Mstar-M200) and (M200-c) introduce into the kappa_estimates? To do: implement scatter in scaling relations, and explore distribution (kapparec-kappatrue), where kappa is kappakeeton. Then go on to look at effects of zerr, Mstarerr, as a function of those quantities.
+* How much uncertainty in kappa do zerr, Mstarerr, (Mstar-M200) and (M200-c) introduce into the kappa estimates? To do: implement scatter in scaling relations, and explore distribution (kapparec-kappatrue), where kappa is kappakeeton. Then go on to look at effects of zerr, Mstarerr, as a function of those quantities.
 
