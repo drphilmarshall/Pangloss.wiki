@@ -36,3 +36,22 @@ Finally, a distribution of kappa_keetons:
 ![Keeton_distribution](http://www.ast.cam.ac.uk/~tcollett/Kappa_keeton_distribution.png)
 
 Figure 3. kappa_keeton distribution for 1000 randomly chosen lens galaxies, with z_l = 0.6+/-0.02 and zs = 1.4. Halos in lightcones of 5 arcmin radius from the optical axis were included. Because we are overbudgeting the mass,  the centroid of our kappa_keeton distribution is too high, but promisingly the shape is similar to the figure in Suyu et al 2010.
+
+
+Questions (for next time):
+
+Convergence PDFs:
+* The kappa map from Stefan is presumably the convergence acting on a source at zs due to all the mass in the Universe, and so does not have an associated lens redshift. Is this the kappa that appears in D = D'/(1-kappa)? 
+* Does the histogram of kappa values read off from Stefan's map match the histogram in Suyu et al 2010? To do: get histogram file from Sherry, compare with home-made histogram from Stefan's map.
+
+Convergence calculation:
+* What are the correct distances to use in this calculation? eg When computing halo angular sizes, or critical densities, or beta factors... Is there a useful approximation to the full Blandford ray-tracing answer? Or should we just wait for the full formalism to be completed?
+* What should we do about the smooth component of matter (that is not included in the halos in the catalog, but is related to the matter density needed in the distance calculations)? Can we compute a kappa_smooth that we can just subtract from our current kappa estimates that emulates the full treatment? This might involve the "convergence due to a uniform disk" or somesuch...
+
+Regarding the estimation of kappa in real life, there are 2 things we'd like to investigate:
+1) How good an approximation is kappa_keeton to the true kappa?
+2) How well can we reconstruct the mass in the lightcones given observations of ugriz and position? Or in the short term, z and M*?
+
+* Soon we will want to compare reconstructed kappa values with true kappa values from Stefan's ray tracing (or elsewhere). How should this be done? To do: work through probability theory and derive this. Also look at distribution of (kappa_rec-kappa_true), and (kappa_keeton - kappa_true), to start answering Q1. 
+* How much uncertainty in kappa do z_err, M*_err, (M*-M200) and (M200-c) introduce into the kappa_estimates? To do: implement scatter in scaling relations, and explore distribution (kappa_rec-kappa_true), where kappa is kappa_keeton. Then go on to look at effects of z_err, M*_err, as a function of those quantities.
+
