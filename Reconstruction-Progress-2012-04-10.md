@@ -8,7 +8,7 @@ We have initial curves of growth and kappa PDFs, using the Keeton approximation.
 
 We have written code to drill out a lightcone around any point in one of Stefan's halo catalogs. We can calculate kappakeeton (a scheme for combining the contribution to kappa and gamma from halos at different redshifts) for every halo, assuming an NFW profile, and a concentration-mass relation. 
 
-We don't yet include stellar mass. We cannot correctly account for the kappa expected from a smooth component, as we don't know how much of the Millennium Simulation matter is not held in the halos in the catalogs, and we are also worried about the validity of angular diameter distances (that go into the Keeton approximation) in such an inhomogeneous lightcone. Also, note that we are not yet reconstructing mass from the galaxy photometry, but rather just exploring the lightcones' mass distributions, to try and understand the lightcone radii we will likely need, as well as the uncertainty introduced by various inferences (notably z and M*) and scaling relations (notably M200-c, M*-M200).
+We don't yet include stellar mass. We cannot correctly account for the kappa expected from a smooth component, as we don't know how much of the Millennium Simulation matter is not held in the halos in the catalogs, and we are also worried about the validity of angular diameter distances (that go into the Keeton approximation) in such an inhomogeneous lightcone. Also, note that we are not yet reconstructing mass from the galaxy photometry, but rather just exploring the lightcones' mass distributions, to try and understand the lightcone radii we will likely need, as well as the uncertainty introduced by various inferences (notably z and Mstar) and scaling relations (notably M200-c, Mstar-M200).
 
 Below are two simple plots, showing the contents and lensing effect in a randomly selected line of sight. The kappakeeton = 0.11 in this lightcone is fairly high, but it isn't particularly atypical (as we show in the third plot in this post). We expect these simple kappa estimates to be biased high, since we don't subtract the smooth component implied by our choice of cosmological matter density used in the distance estimates.
 
@@ -22,7 +22,7 @@ Figure 1. Top: A view of all the galaxies in a cone, radius 5 arcseconds. Each y
 
 ![keeton cont](http://www.ast.cam.ac.uk/~tcollett/curve_of_growth.png)
 
-Figure 2. Top: The growth of kappa_keeton as a function of distance from the line of sight, including all the galaxies in the above cone, for a lens at z_l =0.6 and source at z_s =2.0. Bottom: lightcone contents, plotted in redshift and radial distance from the line of sight. Each galaxy is represented by a yellow circle, with area proportional to r band flux; the red circles represent the contribution to kappakeeton from each galaxy. (The red circles are plotted underneath the yellow circles, so most are too small to see.) The vertical lines show the lens and source plane redshifts used in the convergence calculation.
+Figure 2. Top: The growth of kappa_keeton as a function of distance from the line of sight, including all the galaxies in the above cone, for a lens at zd =0.6 and source at zs =2.0. Bottom: lightcone contents, plotted in redshift and radial distance from the line of sight. Each galaxy is represented by a yellow circle, with area proportional to r band flux; the red circles represent the contribution to kappakeeton from each galaxy. (The red circles are plotted underneath the yellow circles, so most are too small to see.) The vertical lines show the lens and source plane redshifts used in the convergence calculation.
 
 Notes for Figure 2:
 The growth curve keeps increasing with radius - this is because we are always adding mass with more halos, without adding more void to balance it. At large radii this curve should be asymptoting.
@@ -35,7 +35,7 @@ As expected, if a halo isn't close to the line of sight or it isn't close to the
 Finally, a distribution of kappakeetons:
 ![Keeton_distribution](http://www.ast.cam.ac.uk/~tcollett/Kappa_keeton_distribution.png)
 
-Figure 3. kappa_keeton distribution for 1000 randomly chosen lens galaxies, with z_l = 0.6+/-0.02 and zs = 1.4. Halos in lightcones of 5 arcmin radius from the optical axis were included. Because we are overbudgeting the mass,  the centroid of our kappa_keeton distribution is too high, but promisingly the shape is similar to the figure in Suyu et al 2010.
+Figure 3. kappa_keeton distribution for 1000 randomly chosen lens galaxies, with zd = 0.6+/-0.02 and zs = 1.4. Halos in lightcones of 5 arcmin radius from the optical axis were included. Because we are overbudgeting the mass,  the centroid of our kappa_keeton distribution is too high, but promisingly the shape is similar to the figure in Suyu et al 2010.
 
 
 ## Questions (for next time):
@@ -57,8 +57,8 @@ Regarding the estimation of kappa in real life, there are 2 things we'd like to 
 
 1. How good an approximation is kappakeeton to the true kappa?
 
-2. How well can we reconstruct the mass in the lightcones given observations of ugriz and position? Or in the short term, z and M*?
+2. How well can we reconstruct the mass in the lightcones given observations of ugriz and position? Or in the short term, z and Mstar?
 
 * Soon we will want to compare reconstructed kappa values with true kappa values from Stefan's ray tracing (or elsewhere). How should this be done? To do: work through probability theory and derive this. Also look at distribution of (kapparec-kappatrue), and (kappakeeton - kappatrue), to start answering Q1. 
-* How much uncertainty in kappa do zerr, M*err, (M*-M200) and (M200-c) introduce into the kappa_estimates? To do: implement scatter in scaling relations, and explore distribution (kapparec-kappatrue), where kappa is kappa_keeton. Then go on to look at effects of zerr, M*err, as a function of those quantities.
+* How much uncertainty in kappa do zerr, Mstarerr, (Mstar-M200) and (M200-c) introduce into the kappa_estimates? To do: implement scatter in scaling relations, and explore distribution (kapparec-kappatrue), where kappa is kappakeeton. Then go on to look at effects of zerr, Mstarerr, as a function of those quantities.
 
