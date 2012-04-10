@@ -48,6 +48,7 @@ Figure 3. kappa_keeton distribution for 1000 randomly chosen lens galaxies, with
 **Convergence calculation:**
 
 At the moment we are using kappakeeton, partly as a placeholder for a more accurate kappablandford - but what if kappa_keeton could be made _sufficiently accurate_?
+
 * What are the correct distances to use in this calculation? eg When computing halo angular sizes, or critical densities, or beta factors... Is there a useful approximation to the full Blandford ray-tracing answer? Or should we just wait for the full formalism to be completed?
 * What should we do about the smooth component of matter (that is not included in the halos in the catalog, but is related to the matter density needed in the distance calculations)? Can we compute a kappasmooth that we can just subtract from our current kappa estimates that emulates the full treatment? This might involve the "convergence due to a uniform disk" or somesuch...
 
