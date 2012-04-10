@@ -38,7 +38,7 @@ Finally, a distribution of kappa_keetons:
 Figure 3. kappa_keeton distribution for 1000 randomly chosen lens galaxies, with z_l = 0.6+/-0.02 and zs = 1.4. Halos in lightcones of 5 arcmin radius from the optical axis were included. Because we are overbudgeting the mass,  the centroid of our kappa_keeton distribution is too high, but promisingly the shape is similar to the figure in Suyu et al 2010.
 
 
-Questions (for next time):
+## Questions (for next time):
 
 Convergence PDFs:
 * The kappa map from Stefan is presumably the convergence acting on a source at zs due to all the mass in the Universe, and so does not have an associated lens redshift. Is this the kappa that appears in D = D'/(1-kappa)? 
