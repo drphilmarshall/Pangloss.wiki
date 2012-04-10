@@ -14,13 +14,13 @@ Below are two simple plots, showing the contents and lensing effect in a randoml
 
 ***
 
-![view](http://www.ast.cam.ac.uk/~tcollett/view_of_a_lightcone.png)
+![view](http://www.ast.cam.ac.uk/~tcollett/Pangloss/view_of_a_lightcone.png)
 
 Figure 1. Top: A view of all the galaxies in a cone, radius 5 arcseconds. Each yellow circle represents a galaxy, with area proportional to r band flux. Bottom: The same, but now in the y-redshift plane, and with black circles under plotted, area proportional to subhalo mass.
 
 ***
 
-![keeton cont](http://www.ast.cam.ac.uk/~tcollett/curve_of_growth.png)
+![keeton cont](http://www.ast.cam.ac.uk/~tcollett/Pangloss/curve_of_growth.png)
 
 Figure 2. Top: The growth of kappa_keeton as a function of distance from the line of sight, including all the galaxies in the above cone, for a lens at zd =0.6 and source at zs =2.0. Bottom: lightcone contents, plotted in redshift and radial distance from the line of sight. Each galaxy is represented by a yellow circle, with area proportional to r band flux; the red circles represent the contribution to kappakeeton from each galaxy. (The red circles are plotted underneath the yellow circles, so most are too small to see.) The vertical lines show the lens and source plane redshifts used in the convergence calculation.
 
@@ -33,7 +33,7 @@ As expected, if a halo isn't close to the line of sight or it isn't close to the
 
 ***
 Finally, a distribution of kappakeetons:
-![Keeton_distribution](http://www.ast.cam.ac.uk/~tcollett/Kappa_keeton_distribution.png)
+![Keeton_distribution](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Kappa_keeton_distribution.png)
 
 Figure 3. kappa_keeton distribution for 1000 randomly chosen lens galaxies, with zd = 0.6+/-0.02 and zs = 1.4. Halos in lightcones of 5 arcmin radius from the optical axis were included. Because we are overbudgeting the mass,  the centroid of our kappa_keeton distribution is too high, but promisingly the shape is similar to the figure in Suyu et al 2010.
 
