@@ -40,13 +40,18 @@ Figure 3. kappa_keeton distribution for 1000 randomly chosen lens galaxies, with
 
 ## Questions (for next time):
 
-Convergence PDFs:
+Convergence from Stefan:
+
 * The kappa map from Stefan is presumably the convergence acting on a source at zs due to all the mass in the Universe, and so does not have an associated lens redshift. Is this the kappa that appears in D = D'/(1-kappa)? 
 * Does the histogram of kappa values read off from Stefan's map match the histogram in Suyu et al 2010? To do: get histogram file from Sherry, compare with home-made histogram from Stefan's map.
 
 Convergence calculation:
+
+At the moment we are using kappa_keeton, partly as a placeholder for a more accurate kappa_blandford - but what if kappa_keeton could be made _sufficiently accurate_?
 * What are the correct distances to use in this calculation? eg When computing halo angular sizes, or critical densities, or beta factors... Is there a useful approximation to the full Blandford ray-tracing answer? Or should we just wait for the full formalism to be completed?
 * What should we do about the smooth component of matter (that is not included in the halos in the catalog, but is related to the matter density needed in the distance calculations)? Can we compute a kappa_smooth that we can just subtract from our current kappa estimates that emulates the full treatment? This might involve the "convergence due to a uniform disk" or somesuch...
+
+Convergence estimation:
 
 Regarding the estimation of kappa in real life, there are 2 things we'd like to investigate:
 
