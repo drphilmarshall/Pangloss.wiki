@@ -11,7 +11,7 @@ b) Place down mass according to a statistical prescription.
 b) is the sensible option, but how do we inform it. Presumably, there is more matter near a huge halo, than floating around in a void. But how much more? and where statistically is it?
 
 
-The Kappa curve of growth should be flat at large radii - the universe is homogeneous. 
+The Kappa curve of growth should be flat at large radii - the universe is homogeneous. The Keeton curve keeps growing. This must be nonsense.
 
 
 ***
