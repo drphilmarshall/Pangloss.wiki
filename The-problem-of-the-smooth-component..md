@@ -6,7 +6,9 @@ Thoughts:
 
 If we want to replace the missing matter there are only two places we can put it
 a) Add mass to the halos; but we know this is wrong because it would have been found by the halo finder.
-b) Place down mass according to a statistical prescription
+b) Place down mass according to a statistical prescription.
+
+b) is the sensible option, but how do we inform it. Presumably, there is more matter near a huge halo, than floating around in a void
 
 
 ***
