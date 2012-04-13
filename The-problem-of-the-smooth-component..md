@@ -19,4 +19,6 @@ The Kappa curve of growth should be flat at large radii - the universe is homoge
 
 Potential solutions:
 
-Statistics: maybe we can't infer what's going on with the smooth component. We adopt a hybrid model of reconstructing what we see, and use a simulation to give us Pr(kappa_unseen|kappa_seen).
+1) Statistics: maybe we can't infer what's going on with the smooth component. We adopt a hybrid model of reconstructing what we see, and use a simulation to give us Pr(kappa_unseen|kappa_seen).
+
+2) Reconstructions - ideas???
