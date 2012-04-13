@@ -1,4 +1,4 @@
-Problem: Kappa_keeton is wrong; it always adds. What is the missing matter? What does it do to Kappa? What do we need to add/subtract if we're going to reconstruct Kappa completely.
+Problem: What is the missing matter? What does it do to Kappa? What do we need to add/subtract if we're going to reconstruct Kappa completely. Also Kappa_keeton is wrong; it always adds. How do we solve for this?
 
 ***
 
