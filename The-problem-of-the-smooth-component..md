@@ -1,9 +1,14 @@
 Problem: Kappa_keeton is wrong; it always adds. What is the missing matter? What does it do to Kappa? What do we need to add/subtract if we're going to reconstruct Kappa completely.
 
+***
+
 Thoughts:
 
+If we want to replace the missing matter there are only two places we can put it
+a) Add mass to the halos; but we know this is wrong because it would have been found by the halo finder.
+b) Place down mass according to a statistical prescription
 
 
-
+***
 
 Potential solutions:
