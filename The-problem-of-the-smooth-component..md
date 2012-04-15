@@ -4,7 +4,9 @@ Problem: the halos in the catalogs (either simulated or reconstructed from photo
 
 Thoughts:
 
-If we want to replace the missing matter there are only two places we can put it:
+We need to work out how much matter is missing _in the whole catalogue_ as a function of redshift. Once we know this, we need a method for painting on the extra matter.
+
+If we want to replace the missing matter there are only _several_ places we can put it:
 a) Add mass to the halos, to account for the unresolved mass not found by the halo finder.
 b) Place down mass according to some statistical prescription.
 
@@ -17,9 +19,20 @@ The amount of matter is in a void is very hard to measure. So how do we know if 
 The mass budget is an important concept: however we assign mass, the global mean density at redshift z must end up being Omega_m*rho_crit(z). But the local mean density can vary: it's this that might be related to the number and mass of halos present in the locality.
 
 ***
+Once we know how much mass we have to play with, we should try different scemes for putting it down. We should investigate them all, and see how well we can do.
+
+1) The whole universe starts as a void.
+2) We fill the void with the halos in our catalogue.
+3) We fill in the remaining mass according to:
+A. Add all the missing mass as a homogeneous fluid.
+B. Add all the mass to (sub)halos, with a proportionality to their mass. This extra mass needn't be NFW.
+C. Paint mass in filaments between halos, with mass proportional to halo masses, and scaling with halo seperations (I doubt this will work - but it's a reasonable physical model).
+D. We combine ABC with a certain amount of the missing matter in each component such that the total missing mass is correct.  
+
+***
 
 Potential solutions:
 
 1) Statistics: maybe we can't infer what's going on with the smooth component. We adopt a hybrid model of reconstructing what we see, and use a simulation to give us Pr(kappa_unseen|kappa_seen).
 
-2) Reconstructions - ideas???
+2) Reconstructions - see above
