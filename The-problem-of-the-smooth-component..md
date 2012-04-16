@@ -6,7 +6,7 @@ Thoughts:
 
 We need to work out how much matter is missing _in the whole catalogue_ as a function of redshift. Once we know this, we need a method for painting on the extra matter.
 
-If we want to replace the missing matter there are only _several_ places we can put it:
+If we want to replace the missing matter there are _several_ places we can put it:
 a) Add mass to the halos, to account for the unresolved mass not found by the halo finder.
 b) Place down mass according to some statistical prescription.
 
