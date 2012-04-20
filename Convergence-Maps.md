@@ -9,6 +9,6 @@ The issue is the interpretation of the pixel numbers. Pixel 0,0 is in the bottom
 >    - physical coordinates: 0.00232653752829 0.00367303177544 (radians)
 >    - approximate world coordinates: 359.867675781 0.21044921875 (degrees)
 >    - ds9 image coordinates: 2185 2264
->    Value of kappa =  0.0169250555336
->  Compare with expected value: 0.0169251
+>    - Value of kappa =  0.0169250555336
+>    - Compare with expected value: 0.0169251
 
