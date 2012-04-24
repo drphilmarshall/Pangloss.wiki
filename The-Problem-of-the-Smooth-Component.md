@@ -34,12 +34,15 @@ Given these desiderata, our basic plan for laying in a smooth component is to sl
 0) Derive the PDF for the smooth component density rhoS at redshift z given the density in halos there, rhoH, from N non-lens lightcones: Pr(rhoS|rhoH,z)
 
 1) Start with an empty universe.
+
 2) Add in the halos in the catalog, with truncation radius Rt = a*Rvir, at their given sky positions and redshift slices 
+
 3) In each redshift slice:
    * Compute density in halos rhoH
    * Draw a smooth density rhoS from Pr(rhoS|rhoH,z) 
    * Add in a mass sheet with the corresponding surface density SigmaS
    * Subtract off the global mean surface density 
+
 4) Compute kappa for lightcone from the sum of each halo and sheet's contributions.
 
 
