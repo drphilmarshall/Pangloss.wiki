@@ -1,6 +1,6 @@
-_The halos in the catalogs (either simulated or reconstructed from photometric galaxy catalogs) do not contain all the mass in the Universe. The rest is presumably distributed in smaller clumps, along filaments and not in voids, but in any case hard to predict. Can this missing matter be modelled as a uniform density distribution, the "smooth component"? What does this smooth component do to the final observed kappa? Is it positive or negative?
+_The halos in the catalogs (either simulated or reconstructed from photometric galaxy catalogs) do not contain all the mass in the Universe. The rest is presumably distributed in smaller clumps, along filaments and not in voids, but in any case hard to predict. Can this missing matter be modelled as a uniform density distribution, the "smooth component"? What does this smooth component do to the final observed kappa? Is it positive or negative?_
 
-What do we need to do in order to predict kappa accurately?  The Keeton approximation is obviously wrong;  kappa_keeton always adds! Is there a way to recover from this, such that the curves of growth asymptote to a constant value, and so that kappa_hilbert is accurately recovered in the MS fields?_
+_What do we need to do in order to predict kappa accurately?  The Keeton approximation is obviously wrong;  kappakeeton always adds! Is there a way to recover from this, such that the curves of growth asymptote to a constant value, and so that kappa_hilbert is accurately recovered in the MS fields?_
 
 [Back up to the project page](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction)
 
