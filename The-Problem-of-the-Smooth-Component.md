@@ -1,11 +1,15 @@
-_The halos in the catalogs (either simulated or reconstructed from photometric galaxy catalogs) do not contain all the mass in the Universe. The rest is presumably distributed in smaller clumps, along filaments and not in voids, but in any case hard to predict. Can this missing matter be modelled as a uniform density distribution, the "smooth component"? What does this smooth component do to the final observed kappa? What do we need to add/subtract in order to predict kappa accurately?  The Keeton approximation is obviously wrong;  kappa_keeton always adds! Is there a way to recover from this, such that the curves of growth asymptote to a constant value, and so that kappa_hilbert is accurately recovered in the MS fields?_
+_The halos in the catalogs (either simulated or reconstructed from photometric galaxy catalogs) do not contain all the mass in the Universe. The rest is presumably distributed in smaller clumps, along filaments and not in voids, but in any case hard to predict. Can this missing matter be modelled as a uniform density distribution, the "smooth component"? What does this smooth component do to the final observed kappa? Is it positive or negative?
+
+What do we need to do in order to predict kappa accurately?  The Keeton approximation is obviously wrong;  kappa_keeton always adds! Is there a way to recover from this, such that the curves of growth asymptote to a constant value, and so that kappa_hilbert is accurately recovered in the MS fields?_
 
 [Back up to the project page](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction)
 
 
 ## The Mass Budget
 
-We need to work out how much matter is missing _in the whole catalogue_, as a function of redshift. Once we know this, we'll then need a method for painting in the extra matter.  The mass budget is an important concept: however we assign mass, the _global mean density_ at redshift z must end up being Omegam(z)*rhocrit(z). But the _local mean density_ can vary: it's this that might be related to the number and mass of halos present in the locality.
+We need to work out how much matter is missing _in the whole catalogue_, as a function of redshift. Once we know this, we'll then need a method for painting in the extra matter. And then, we need to convert density to over/under-density, so that distances calculated in the uniform density assumption (FRW dust model) arestill approximately right.
+
+The mass budget is an important concept: however we assign mass, the _global mean density_ at redshift z must end up being Omegam(z)*rhocrit(z). But the _local mean density_ can vary: it's this that might be related to the number and mass of halos present in the locality.
 
 The amount of matter in between galaxies is very hard to measure. So how do we know if our line of sight is under- or over-dense, and by how much? Following Chris and Leon's work, we can compare reconstructed lens lightcones with reconstructed non-lens lightcones in the simulations (to check we are using an accurate recipe) and then again with observed fields. Note that in each case we need to _assume an Omegam_ to compare the mass in halos with the total mass in the cone (which on average should be \int Omegam(z)*rhocrit(z)*dv), so checking against simulations with different cosmological parameters could be important. We will also need a _large number_ of _uncorrelated_ non-lens lightcones to make sure we not limited by sample variance.
 
@@ -36,6 +40,7 @@ Given these desiderata, our basic plan for laying in a smooth component is to sl
    * Compute density in halos rhoH
    * Draw a smooth density rhoS from Pr(rhoS|rhoH,z) 
    * Add in a mass sheet with the corresponding surface density SigmaS
+   * Subtract off the global mean surface density 
 4) Compute kappa for lightcone from the sum of each halo and sheet's contributions.
 
 
