@@ -2,7 +2,9 @@
 
 _TC, PJM 2012-04-10_
 
-We have initial curves of growth and kappa PDFs, using the Keeton approximation. We see a few galaxies dominate the convergence from within 1 arcminute from the line of sight, but also significant contributions from galaxies outside this aperture. The smooth mass component and correct distances are already a concern. 
+_We have initial curves of growth and kappa PDFs, using the Keeton approximation. We see a few galaxies dominate the convergence from within 1 arcminute from the line of sight, but also significant contributions from galaxies outside this aperture. The smooth mass component and correct distances are already a concern._
+
+[Back up to the project page](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction)
 
 ***
 
@@ -63,3 +65,5 @@ Regarding the estimation of kappa in real life, there are 2 things we'd like to 
 * Soon we will want to compare reconstructed kappa values with true kappa values from Stefan's ray tracing (or elsewhere). How should this be done? To do: work through probability theory and derive this. Also look at distribution of (kapparec-kappatrue), and (kappakeeton - kappatrue), to start answering Q1. 
 * How much uncertainty in kappa do zerr, Mstarerr, (Mstar-M200) and (M200-c) introduce into the kappa estimates? To do: implement scatter in scaling relations, and explore distribution (kapparec-kappatrue), where kappa is kappakeeton. Then go on to look at effects of zerr, Mstarerr, as a function of those quantities.
 
+
+[Back up to the project page](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction)
