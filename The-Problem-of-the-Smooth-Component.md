@@ -7,9 +7,8 @@ _What do we need to do in order to predict kappa accurately?  The Keeton approxi
 
 ## The Mass Budget
 
-We need to work out how much matter is missing _in the whole catalogue_, as a function of redshift. Once we know this, we'll then need a method for painting in the extra matter. And then, we need to convert density to over/under-density, so that distances calculated in the uniform density assumption (FRW dust model) arestill approximately right.
 
-The mass budget is an important concept: however we assign mass, the _global mean density_ at redshift z must end up being Omegam(z)*rhocrit(z). But the _local mean density_ can vary: it's this that might be related to the number and mass of halos present in the locality.
+The mass budget is an important concept: however we assign mass, the _global mean density_ at redshift z must end up being Omegam(z)*rhocrit(z). But the _local mean density_ can vary: it's this that might be related to the number and mass of halos present in the locality.  And then, we need to convert density to over/under-density, so that distances calculated in the uniform density assumption (FRW dust model) are still approximately right.
 
 The amount of matter in between galaxies is very hard to measure. So how do we know if our line of sight is under- or over-dense, and by how much? Following Chris and Leon's work, we can compare reconstructed lens lightcones with reconstructed non-lens lightcones in the simulations (to check we are using an accurate recipe) and then again with observed fields. Note that in each case we need to _assume an Omegam_ to compare the mass in halos with the total mass in the cone (which on average should be \int Omegam(z)*rhocrit(z)*dv), so checking against simulations with different cosmological parameters could be important. We will also need a _large number_ of _uncorrelated_ non-lens lightcones to make sure we not limited by sample variance.
 
