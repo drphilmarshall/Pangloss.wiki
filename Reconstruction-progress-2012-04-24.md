@@ -11,7 +11,7 @@ Figure 1. Truncation radius is important: 3 Curves of growth for different hard 
 
 ![truncations](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Hardcuts/keetondist.png)
 
-Figure 2. Kappa_keeton and Kappa_hilbert distributions, with a halo truncation at 10*R_vir.
+Figure 2. Kappa_keeton and Kappa_hilbert distributions for 100 randomly choosen lines of sight. This kappa_keeton uses a hard halo truncation at 10*R_vir. 
 
 
 [Back up to the project page](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction)
