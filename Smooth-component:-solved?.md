@@ -5,10 +5,11 @@ The formalism is as follows:
 0. Apply any selection cuts to your catalogue (e.g. a magnitude cut)
 1. Bin the universe into redshift slices.
 2. Calculate all the mass in each slice (neglecting any mass in halos that failed selection cuts). This requires a truncation radius to picked, which must be the same as the truncation radius used in the kappa reconstructions. [(We looked at truncation last time)](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction-Progress-2012-04-24)
-3. Calculate kappa_slice using m_slice, area_slice and sigmacrit_slice
-4. Add kappa_slices according to the keeton prescription
+3. Calculate kappa_slice according to (TotalMass_slice/area_slice)/sigmacrit_slice
+4. Add kappa_slices according to the keeton prescription, to give kappa_smooth.
+5. Subtract kappa_smooth from the total kappa_keeton of each line of sight.
 
-This leaves kappa_smooth, which is a function of truncation radius and magnitude cut. It can be calculated in ~20 seconds for a 1 square degree patch of stefan's catalogues. You only need to calculate it once, unless you change the truncation radius/selection cuts
+The kappa_smooth is a function of truncation radius and magnitude cut. It can be calculated in ~20 seconds for a 1 square degree patch of Stefan's catalogues. You only need to calculate it once, unless you change the truncation radius/selection cuts.
 
 ![kappa histograms](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/3trunc.png)
 
@@ -23,9 +24,9 @@ a) you change underlying cosmology used to reconstruct kappa_keeton (OmegaM: 0.2
 or 
 b) you alter the truncation radius
 
-We think the scatter is coming from unseen matter below the resolution of the halo catalogue. (hence kappa_keeton being less broad). 
+We think the scatter is coming from unseen matter below the resolution of the halo catalogue. (hence kappa_keeton being less broad than kappa_hilbert). 
 
-For individual LoS the largest kappa-k-kappa_h come from the LoS with the largest kappa_hilbert; LoS that go close to the centres of halos aren't treated properly yet, but these lines of sight only contribute a small part of the 0.04 scatter.
+For individual LoS the largest kappa_k-kappa_h come from the LoS with the largest kappa_hilbert; LoS that go close to the centres of halos aren't treated properly yet, but these lines of sight only contribute a small part of the 0.04 scatter.
 
 ***
 
