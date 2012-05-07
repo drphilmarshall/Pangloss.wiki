@@ -13,3 +13,28 @@ This leaves kappa_smooth, which is a function of truncation radius and magnitude
 ![kappa histograms](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/3trunc.png)
 
 Fig 1. A 'smooth corrected' histogram of kappa_keeton, kappa_hilbert and the difference between the two (1000 sightlines). The equation at the top is the bias and Gaussian scatter on kappa_keeton-kappa_hilbert.
+
+***
+
+But what about this 0.04 scatter in kappa_keeton-kappa_hilbert?
+
+It doesn't change if: 
+a) you change underlying cosmology used to reconstruct kappa_keeton (OmegaM: 0.25->0.3, and h:0.7->0.73)
+or 
+b) you alter the truncation radius
+
+We think the scatter is coming from unseen matter below the resolution of the halo catalogue. (hence kappa_keeton being less broad). 
+
+For individual LoS the largest kappa-k-kappa_h come from the LoS with the largest kappa_hilbert; LoS that go close to the centres of halos aren't treated properly yet, but these lines of sight only contribute a small part of the 0.04 scatter.
+
+***
+
+More results will appear here soon (hopefully)
+
+
+* How much of the total external convergence in a time delay lens system comes from visible galaxies? How does this change as a function of magnitude cut?
+
+* Where are the most important galaxies? Do the massive galaxies dominate, or is it the the galaxies nearest the optical axis, or some combination of these? How many galaxies account for 50%, and 95% of the convergence on a typical line of sight?
+
+* Can the Hilbert (ray-traced) convergence be recovered by halo model lightcone reconstruction? With what scatter and bias? Which recipes are the dominant sources of these uncertainties?
+
