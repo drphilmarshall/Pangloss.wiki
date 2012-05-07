@@ -23,8 +23,10 @@ It doesn't change if:
 a) you change underlying cosmology used to reconstruct kappa_keeton (OmegaM: 0.25->0.3, and h:0.7->0.73)
 or 
 b) you alter the truncation radius
+or 
+c) you subtly break kappa_keeton (removing the gamma<->kappa mixing that kappa_keeton uses)
 
-We think the scatter is coming from unseen matter below the resolution of the halo catalogue. (hence kappa_keeton being less broad than kappa_hilbert). 
+Therefore, we think the scatter is coming from unseen matter below the resolution of the halo catalogue. (hence kappa_keeton being less broad than kappa_hilbert). 
 
 For individual LoS the largest kappa_k-kappa_h come from the LoS with the largest kappa_hilbert; LoS that go close to the centres of halos aren't treated properly yet, but these lines of sight only contribute a small part of the 0.04 scatter.
 
