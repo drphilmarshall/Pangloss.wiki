@@ -31,7 +31,13 @@ Therefore, we think the scatter is coming from unseen matter below the resolutio
 For individual LoS the largest kappa_k-kappa_h come from the LoS with the largest kappa_hilbert; LoS that go close to the centres of halos aren't treated properly yet, but these lines of sight only contribute a small part of the 0.04 scatter.
 
 ***
+How does kappa_k-kappa_h vary as a function of LoS distance to the nearest visible light?
+---> It doesn't! (But we haven't built in a group finder yet, which is necessary for the question "how does it vary as a function of distance to the nearest group/cluster")
 
+#Put in a figure here.
+Figure 2. ....
+
+***
 More results will appear here soon (hopefully)
 
 
