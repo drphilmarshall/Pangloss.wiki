@@ -54,3 +54,7 @@ A reminder of our 3 questions:
 
 * Can the Hilbert (ray-traced) convergence be recovered by halo model lightcone reconstruction? With what scatter and bias? Which recipes are the dominant sources of these uncertainties?
 
+***
+![Figure3](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/figure3.png)
+
+Fig 3. Smooth correction as a function of i band depth. We cant go past i=25 because the catalogue doesn't go deeper.
