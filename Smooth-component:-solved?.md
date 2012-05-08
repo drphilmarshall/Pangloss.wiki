@@ -35,10 +35,10 @@ How does kappa_k-kappa_h vary as a function of LoS distance to the nearest visib
 ---> It doesn't! (But we haven't built in a group finder yet, which is necessary for the question "how does it vary as a function of distance to the nearest group/cluster")
 
 ![Delta_kappa vs LoS distance](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/Fig2.png)
+
 Fig 2. The scatter in kappa_keeton-kappa_hilbert as a function of distance to the nearest halo. Left and black, LoS distance is to the nearest halo in the catalogue. Right and green, LoS distance is to the nearest halo with i<22
 ***
-More results will appear here soon (hopefully)
-
+A reminder of our 3 questions:
 
 * How much of the total external convergence in a time delay lens system comes from visible galaxies? How does this change as a function of magnitude cut?
 
