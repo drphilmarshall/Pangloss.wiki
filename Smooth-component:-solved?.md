@@ -59,6 +59,6 @@ A reminder of our 3 questions:
 
 Fig 3. Smooth correction as a function of i band depth. We cant go past i=25 because the catalogue doesn't go deeper.
 ***
-![Figure4](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/fig3.png)
+![Figure4](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/fig4.png)
 
 Fig 4. Sanity check. Kappa_keeton and kappa_hilbert ARE correlated.
