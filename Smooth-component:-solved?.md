@@ -34,9 +34,8 @@ For individual LoS the largest kappa_k-kappa_h come from the LoS with the larges
 How does kappa_k-kappa_h vary as a function of LoS distance to the nearest visible light?
 ---> It doesn't! (But we haven't built in a group finder yet, which is necessary for the question "how does it vary as a function of distance to the nearest group/cluster")
 
-#Put in a figure here.
-Figure 2. ....
-
+![Delta_kappa vs LoS distance](???)
+Fig 2. The scatter in kappa_keeton-kappa_hilbert as a function of distance to the nearest halo. Left and black, LoS distance is to the nearest halo in the catalogue. Right and green, LoS distance is to the nearest halo with i<22
 ***
 More results will appear here soon (hopefully)
 
