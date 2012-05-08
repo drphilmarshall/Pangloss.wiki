@@ -11,7 +11,7 @@ The formalism is as follows:
 
 The kappa_smooth is a function of truncation radius and magnitude cut. It can be calculated in ~20 seconds for a 1 square degree patch of Stefan's catalogues. You only need to calculate it once, unless you change the truncation radius/selection cuts.
 
-![kappa histograms](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/3trunc.png)
+![kappa histograms](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/Fig1.png)
 
 Fig 1. A 'smooth corrected' histogram of kappa_keeton, kappa_hilbert and the difference between the two (1000 sightlines). The equation at the top is the bias and Gaussian scatter on kappa_keeton-kappa_hilbert.
 
@@ -34,7 +34,7 @@ For individual LoS the largest kappa_k-kappa_h come from the LoS with the larges
 How does kappa_k-kappa_h vary as a function of LoS distance to the nearest visible light?
 ---> It doesn't! (But we haven't built in a group finder yet, which is necessary for the question "how does it vary as a function of distance to the nearest group/cluster")
 
-![Delta_kappa vs LoS distance](???)
+![Delta_kappa vs LoS distance](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/Fig2.png)
 Fig 2. The scatter in kappa_keeton-kappa_hilbert as a function of distance to the nearest halo. Left and black, LoS distance is to the nearest halo in the catalogue. Right and green, LoS distance is to the nearest halo with i<22
 ***
 More results will appear here soon (hopefully)
