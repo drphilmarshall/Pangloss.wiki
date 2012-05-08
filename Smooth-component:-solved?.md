@@ -11,7 +11,7 @@ The formalism is as follows:
 
 The kappa_smooth is a function of truncation radius and magnitude cut. It can be calculated in ~20 seconds for a 1 square degree patch of Stefan's catalogues. You only need to calculate it once, unless you change the truncation radius/selection cuts.
 
-![kappa histograms](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/figure1.png)
+![kappa histograms](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/fig1.png)
 
 Fig 1. A 'smooth corrected' histogram of kappa_keeton, kappa_hilbert and the difference between the two (1000 sightlines). The equation at the top is the bias and Gaussian scatter on kappa_keeton-kappa_hilbert.
 
@@ -42,7 +42,7 @@ It looks like they are independent!
 
 (We haven't built in a group finder yet, which is necessary for the question "how does it vary as a function of distance to the nearest group/cluster")
 
-![Delta_kappa vs LoS distance](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/figure2.png)
+![Delta_kappa vs LoS distance](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/fig2.png)
 
 Fig 2. The scatter in kappa_keeton-kappa_hilbert as a function of distance to the nearest halo. Left and black, LoS distance is to the nearest halo in the catalogue. Right and green, LoS distance is to the nearest halo with i<22
 ***
@@ -55,6 +55,10 @@ A reminder of our 3 questions:
 * Can the Hilbert (ray-traced) convergence be recovered by halo model lightcone reconstruction? With what scatter and bias? Which recipes are the dominant sources of these uncertainties?
 
 ***
-![Figure3](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/figure3.png)
+![Figure3](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/fig3.png)
 
 Fig 3. Smooth correction as a function of i band depth. We cant go past i=25 because the catalogue doesn't go deeper.
+***
+![Figure4](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/fig3.png)
+
+Fig 4. Sanity check. Kappa_keeton and kappa_hilbert ARE correlated.
