@@ -32,7 +32,10 @@ For individual LoS the largest kappa_k-kappa_h come from the LoS with the larges
 
 ***
 How does kappa_k-kappa_h vary as a function of LoS distance to the nearest visible light?
----> It doesn't! (But we haven't built in a group finder yet, which is necessary for the question "how does it vary as a function of distance to the nearest group/cluster")
+
+It looks like they are independent!
+
+(We haven't built in a group finder yet, which is necessary for the question "how does it vary as a function of distance to the nearest group/cluster")
 
 ![Delta_kappa vs LoS distance](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/Fig2.png)
 
