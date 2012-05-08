@@ -2,7 +2,7 @@ We believe we've solved the [problem of the smooth component](https://github.com
 
 The formalism is as follows:
 
-0. Apply any selection cuts to your catalogue (e.g. a magnitude cut)
+0. Apply any selection cuts to the catalogue (e.g. a magnitude cut)
 1. Bin the universe into redshift slices.
 2. Calculate all the mass in each slice (neglecting any mass in halos that failed selection cuts). This requires a truncation radius to picked, which must be the same as the truncation radius used in the kappa reconstructions. [(We looked at truncation last time)](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction-Progress-2012-04-24)
 3. Calculate kappa_slice according to (TotalMass_slice/area_slice)/sigmacrit_slice
