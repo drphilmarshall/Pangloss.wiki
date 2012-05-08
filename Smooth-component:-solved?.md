@@ -20,10 +20,15 @@ Fig 1. A 'smooth corrected' histogram of kappa_keeton, kappa_hilbert and the dif
 But what about this 0.04 scatter in kappa_keeton-kappa_hilbert?
 
 It doesn't change if: 
+
 a) you change underlying cosmology used to reconstruct kappa_keeton (OmegaM: 0.25->0.3, and h:0.7->0.73)
+
 or 
+
 b) you alter the truncation radius
+
 or 
+
 c) you subtly break kappa_keeton (removing the gamma<->kappa mixing that kappa_keeton uses)
 
 Therefore, we think the scatter is coming from unseen matter below the resolution of the halo catalogue. (hence kappa_keeton being less broad than kappa_hilbert). 
