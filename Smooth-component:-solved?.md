@@ -16,29 +16,12 @@ The kappa_smooth is a function of truncation radius and magnitude cut. It can be
 Fig 1. A 'smooth corrected' histogram of kappa_keeton, kappa_hilbert and the difference between the two (1000 sightlines). The equation at the top is the bias and Gaussian scatter on kappa_keeton-kappa_hilbert.
 
 ***
-
-But what about this 0.04 scatter in kappa_keeton-kappa_hilbert?
-
-It doesn't change if: 
-
-a) you change underlying cosmology used to reconstruct kappa_keeton (OmegaM: 0.25->0.3, and h:0.7->0.73)
-
-or 
-
-b) you alter the truncation radius
-
-or 
-
-c) you subtly break kappa_keeton (removing the gamma<->kappa mixing that kappa_keeton uses)
-
-Therefore, we think the scatter is coming from unseen matter below the resolution of the halo catalogue. (hence kappa_keeton being less broad than kappa_hilbert). 
-
-For individual LoS the largest kappa_k-kappa_h come from the LoS with the largest kappa_hilbert; LoS that go close to the centres of halos aren't treated properly yet, but these lines of sight only contribute a small part of the 0.04 scatter.
-
+scatter
+Therefore, we think the scatter is coming from?
 ***
 How does kappa_k-kappa_h vary as a function of LoS distance to the nearest visible light?
 
-It looks like they are independent!
+It looks like they are fairly independent.
 
 (We haven't built in a group finder yet, which is necessary for the question "how does it vary as a function of distance to the nearest group/cluster")
 
