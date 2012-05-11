@@ -16,8 +16,7 @@ The kappa_smooth is a function of truncation radius and magnitude cut. It can be
 Fig 1. A 'smooth corrected' histogram of kappa_keeton, kappa_hilbert and the difference between the two (1000 sightlines). The equation at the top is the bias and Gaussian scatter on kappa_keeton-kappa_hilbert.
 
 ***
-scatter
-Therefore, we think the scatter is coming from?
+Scatter
 ***
 How does kappa_k-kappa_h vary as a function of LoS distance to the nearest visible light?
 
