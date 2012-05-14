@@ -4,9 +4,8 @@ The formalism is as follows:
 
 0. Apply any selection cuts to the catalogue (e.g. a magnitude cut)
 1. Bin the universe into redshift slices.
-2. Calculate all the mass in each slice (neglecting any mass in halos that failed selection cuts). This requires a truncation radius to picked, which must be the same as the truncation radius used in the kappa reconstructions. [(We looked at truncation last time)](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction-Progress-2012-04-24)Now the rest of the mass must be in the smooth component, so:
-3. Now the rest of the mass must be in the smooth component, so:
-3a. Calculate kappa_slice according to (TotalMass_slice/area_slice)/sigmacrit_slice
+2. Calculate all the mass in each slice (neglecting any mass in halos that failed selection cuts). This requires a truncation radius to picked, which must be the same as the truncation radius used in the kappa reconstructions. [(We looked at truncation last time)](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction-Progress-2012-04-24)
+3. Calculate kappa_slice according to (TotalMass_slice/area_slice)/sigmacrit_slice
 4. Add kappa_slices according to the keeton prescription, to give kappa_smooth.
 5. Subtract kappa_smooth from the total kappa_keeton of each line of sight.
 
