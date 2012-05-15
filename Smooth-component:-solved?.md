@@ -15,7 +15,7 @@ The kappa_smooth is a function of truncation radius and magnitude cut. It can be
 
 Fig 1. A 'smooth corrected' histogram of kappa_keeton, kappa_hilbert and the difference between the two (1000 sightlines). The equation at the top is the bias and Gaussian scatter on kappa_keeton-kappa_hilbert.
 
-![kappa histograms](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/kappatc.png)
+![kappa histograms](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/kappatom.png)
 
 Fig 1a. As Figure 1, but with kappa_TC in place of kappa_keeton. kappa_TC is given by kappa_TC = (1-beta)*kappa_deflector. This is the simplest possible rescaling of kappa, and removes the shear dependence of kappa_keeton.
 
@@ -23,19 +23,17 @@ Fig 1a. As Figure 1, but with kappa_TC in place of kappa_keeton. kappa_TC is giv
 
 
 ***
-Can we minimize the scatter/bias on the kappa_keeton-kappa_hilbert?
+# Can we minimize the scatter/bias on the kappa_TC-kappa_hilbert?
 
+
+Fig 2 Truncation Radius.
+***
+Fig 3 Reconstruction Apperture
 
 ***
-How does kappa_k-kappa_h vary as a function of LoS distance to the nearest visible light?
 
-It looks like they are fairly independent.
+Fig 4 Reconstruction depth
 
-(We haven't built in a group finder yet, which is necessary for the question "how does it vary as a function of distance to the nearest group/cluster")
-
-![Delta_kappa vs LoS distance](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/secondfigure.png)
-
-Fig 2. The scatter in kappa_keeton-kappa_hilbert as a function of distance to the nearest halo. Left and black, LoS distance is to the nearest halo in the catalogue. Right and green, LoS distance is to the nearest halo with i<22
 ***
 A reminder of our 3 questions:
 
