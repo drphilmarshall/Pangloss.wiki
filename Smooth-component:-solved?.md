@@ -17,8 +17,9 @@ Fig 1. A 'smooth corrected' histogram of kappa_keeton, kappa_hilbert and the dif
 
 ![kappa histograms](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/kappatom.png)
 
-Fig 1a. As Figure 1, but with kappa_TC in place of kappa_keeton. kappa_TC is given by kappa_TC = (1-beta)*kappa_deflector. 
-[kappa_keeton is (kappa_TC+(beta^2-beta)(kappa_d^2-gamma_d^2))/((1-(beta*kappa_d)^2)-(beta*gamma_d)^2)]
+Fig 1a. As Figure 1, but with kappa_TC in place of kappa_keeton. kappa_TC is given by kappa_TC = (1-beta)*kappa_deflector. This is the simplest possible rescaling of kappa, and removes the shear dependence of kappa_keeton.
+
+[recall that kappa_keeton is (kappa_TC+(beta^2-beta)(kappa_d^2-gamma_d^2))/((1-(beta*kappa_d)^2)-(beta*gamma_d)^2)]
 
 
 ***
