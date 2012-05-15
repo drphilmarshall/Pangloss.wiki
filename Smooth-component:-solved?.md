@@ -9,14 +9,22 @@ The formalism is as follows:
 4. Add kappa_slices according to the keeton prescription, to give kappa_smooth.
 5. Subtract kappa_smooth from the total kappa_keeton of each line of sight.
 
-The kappa_smooth is a function of truncation radius and magnitude cut. It can be calculated in ~20 seconds for a 1 square degree patch of Stefan's catalogues. You only need to calculate it once, unless you change the truncation radius/selection cuts.
+The kappa_smooth is a function of truncation radius and magnitude cut. It can be calculated in ~20 seconds for a 1 square degree patch of Stefan's catalogues. You only need to calculate it once, unless you change the truncation radius or the selection cuts (i.e. magnitude). This correction doesn't account for the finite nature of our apperture, but if the apperture >> the truncation radius, this should be a small correction.
 
 ![kappa histograms](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/fig1.png)
 
 Fig 1. A 'smooth corrected' histogram of kappa_keeton, kappa_hilbert and the difference between the two (1000 sightlines). The equation at the top is the bias and Gaussian scatter on kappa_keeton-kappa_hilbert.
 
+![kappa histograms](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/kappatom.png)
+
+Fig 1a. As Figure 1, but with kappa_TC in place of kappa_keeton. kappa_TC is given by kappa_TC = (1-beta)*kappa_deflector. 
+[kappa_keeton is (kappa_TC+(beta^2-beta)(kappa_d^2-gamma_d^2))/((1-(beta*kappa_d)^2)-(beta*gamma_d)^2)]
+
+
 ***
-Scatter
+Can we minimize the scatter/bias on the kappa_keeton-kappa_hilbert?
+
+
 ***
 How does kappa_k-kappa_h vary as a function of LoS distance to the nearest visible light?
 
