@@ -23,18 +23,23 @@ Fig 1a. As Figure 1, but with kappa_TC in place of kappa_keeton. kappa_TC is giv
 
 
 ***
-# Can we minimize the scatter/bias on the kappa_TC-kappa_hilbert?
+# Can we minimize the scatter/bias on the kappa_TC-kappa_Hilbert?
 
 ![radius](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/4.png)
 
-Fig 2 Truncation Radius.
+Fig 2. The scatter on kappa_TC-kappa_Hilbert as a function of the Halo Truncation Radius. The solid line shows truncations as a multiple of the virial radius, whilst the dotted line shows truncations as a function of the NFW scale radius. Clearly it doesn't make a significant difference. So long as kappa_truncation >~ 2 R_Vir. All the following plots all assume a truncation at 3 R_Vir.
+
 ***
 ![radius](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/3.png)
-Fig 3 Reconstruction Apperture
+Fig 3, The mean, median and 68% error bars on kappa_TC-kappa_Hilbert as a function of the reconstruction aperture (by which I mean, the maximum distance from the LoS to which the halos are reconstructed). Clearly it is rare for a halo to be important beyond 3 arminutes.
+
+Note that for the median LoS we overestimate kappa, but the mean is fairly close to 0. This is because kappa_TC and kappa_hilbert show different skews. When reconstructing kappa symmetric errors are a poor approximation. It's likely that the different skews come from halos that aren't reconstructed by kappa_TC (mass that isn't in the halo catalogue), and incorrect placement of voids along the line of sight (which obviously don't show up in a catalogue of light!)
 
 ***
 
-Fig 4 Reconstruction depth
+Fig 4 Reconstruction depth. A plot of kappa_TC-kappa_Hilbert as a function of the reconstruction depth (only reconstruct kappa as a function of).
+
+You don't need to go too deep to reconstruct kappa -  
 
 ***
 A reminder of our 3 questions:
