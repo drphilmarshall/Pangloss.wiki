@@ -35,11 +35,14 @@ Fig 2. The scatter on kappa_TC-kappa_Hilbert as a function of the Halo Truncatio
 Fig 3, The mean, median and 68% error bars on kappa_TC-kappa_Hilbert as a function of the reconstruction aperture (by which I mean, the maximum distance from the LoS to which the halos are reconstructed). Clearly it is rare for a halo to be important beyond 3 arminutes.
 
 Note that for the median LoS we overestimate kappa, but the mean is fairly close to 0. This is because kappa_TC and kappa_hilbert show different skews. When reconstructing kappa symmetric errors are a poor approximation. It's likely that the different skews come from:
+
 a) Halos that aren't reconstructed by kappa_TC (mass that isn't in the halo catalogue)
+
 b) Incorrect placement of voids along the line of sight (which obviously don't show up in a catalogue of light!).
+
 c) Scatter in the mass profiles of halos. (Either concentration, or deviations from NFW)
 
-As the next plot shows, it's unlikely to be a) - missing matter.
+As the next plot shows, it's unlikely to be a) missing matter.
 
 ***
 
