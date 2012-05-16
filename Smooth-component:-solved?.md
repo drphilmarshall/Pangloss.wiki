@@ -48,7 +48,7 @@ As the next plot shows, it's unlikely to be a) missing matter.
 
 Fig 4 Reconstruction depth. A plot of kappa_TC-kappa_Hilbert as a function of the reconstruction depth (only reconstruct kappa as a function of).
 
-You don't need to go too deep to reconstruct kappa. The scatter doesn't seem to be coming from very-faint halos. 
+You don't need to go too deep to reconstruct kappa. If this trend continues, it would suggest that the scatter on kappa_TC-kappa_Hilbert doesn't come from very-faint halos. 
 
 ***
 A reminder of our 3 questions:
