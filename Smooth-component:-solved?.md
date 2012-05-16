@@ -27,7 +27,7 @@ Fig 1a. As Figure 1, but with kappa_TC in place of kappa_keeton. kappa_TC is giv
 
 ![radius](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/4.png)
 
-Fig 2. The scatter on kappa_TC-kappa_Hilbert as a function of the Halo Truncation Radius. The solid line shows truncations as a multiple of the virial radius, whilst the dotted line shows truncations as a function of the NFW scale radius. Clearly it doesn't make a significant difference. So long as kappa_truncation >~ 2 R_Vir. All the following plots all assume a truncation at 3 R_Vir.
+Fig 2. The scatter on kappa_TC-kappa_Hilbert as a function of the Halo Truncation Radius. The solid line shows truncations as a multiple of the virial radius, whilst the dotted line shows truncations as a function of the NFW scale radius. Clearly it doesn't make a significant difference. So long as kappa_truncation >~ 2 R_Vir. All the following plots use a truncation at 3 R_Vir.
 
 ***
 ![radius](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/3.png)
