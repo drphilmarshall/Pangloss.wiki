@@ -42,13 +42,11 @@ b) Incorrect placement of voids along the line of sight (which obviously don't s
 
 c) Scatter in the mass profiles of halos. (Either concentration, or deviations from NFW)
 
-As the next plot shows, it's unlikely to be a) missing matter.
-
 ***
 
 Fig 4 Reconstruction depth. A plot of kappa_TC-kappa_Hilbert as a function of the reconstruction depth (only reconstruct kappa as a function of).
 
-You don't need to go too deep to reconstruct kappa. If this trend continues, it would suggest that the scatter on kappa_TC-kappa_Hilbert doesn't come from very-faint halos. 
+Unsurprisingly, as you increase the magnitude limit, the reconstruction improves, but the catalogue stops at i=25, which makes it hard to draw conclusions from this plot. How deep do you need to reconstruct???
 
 ***
 A reminder of our 3 questions:
