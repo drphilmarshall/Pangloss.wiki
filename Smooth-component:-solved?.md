@@ -44,6 +44,9 @@ c) Scatter in the mass profiles of halos. (Either concentration, or deviations f
 
 ***
 
+![radius](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Smoothcorrected/5.png)
+
+
 Fig 4 Reconstruction depth. A plot of kappa_TC-kappa_Hilbert as a function of the reconstruction depth (only reconstruct kappa as a function of).
 
 Unsurprisingly, as you increase the magnitude limit, the reconstruction improves, but the catalogue stops at i=25, which makes it hard to draw conclusions from this plot. How deep do you need to reconstruct???
