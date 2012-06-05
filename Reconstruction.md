@@ -19,5 +19,5 @@ Active investigators: Tom, Phil supported by Stefan
 
 * **We can correct for the smooth component.** We've come up with a method to balance the overall mass budget, and inplemented it. The histograms of kappa keeton-hilbert are now centred on 0 (\pm ~0.002), with scatter at the 0.02 level: we've run up against a wall - matter not in the halo catalogue. [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/Smooth-component:-solved%3F) . _TC 2012-05-22_ 
 
-* **Scatter on the Halo Mass blurs the reconstruction** We've investigated the effects of introducing scatter to the halo mass. Stefan's catalogue has an *interesting* M*-Mhalo relation, so we use Behroozi et al. instead.. [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/Scatter) . _TC 2012-06-05_ 
+* **Scatter on the Halo Mass decreases the accuracy of kappa reconstruction.** We've investigated the effects of introducing scatter to the halo mass. Stefan's catalogue has an *interesting* M*-Mhalo relation, so we use Behroozi et al. instead. [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/Scatter) . _TC 2012-06-05_ 
 
