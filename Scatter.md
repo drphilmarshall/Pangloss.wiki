@@ -33,7 +33,7 @@ So how can we infer what the true M✳-Mhalo errors will be? Behroozi et al. Giv
 **Fig 4.** The reconstructed kappa distribution, derived from reconstructing M✳ using the true M_Halo and Behroozi relation and then reconstructing M_Halo.
 
 
-![behroozi scatter](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Scatter/kappaBehrooziScatter30.png)
+![behroozi scatter](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Scatter/kappaBehrooziScatter21.png)
 
 **Fig 5.** As Fig 4, but adding a 0.15 dex scatter to observed stellar mass. (The observed stellar mass will also have some scatter from the true stellar mass, hence the additional 0.15dex scatter.) 
 This gives a total M✳ scatter of 0.15 dex from the Behroozi relation, and 0.15 dex from observations (add in quadrature).
