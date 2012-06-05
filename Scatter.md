@@ -13,6 +13,7 @@ Adding a scatter to the halo concentration relation is effectively irrelevant - 
 Adding a scatter to the halo mass is a much larger effect; it changes the smooth component from a single number to a distribution:
 
 ![smooth component](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Scatter/smoothvsmasserror.png)
+
 **Fig 2.** The smooth component correction as a function of error on M_Halo
 
 At 0.3 dex error on log(M_halo), the scatter on the smooth component is ~the reconstruction error on kappa_reconstruct-kappa_hilbert. (These errors should add in quadrature).
