@@ -26,7 +26,7 @@ Reconstructing M_Halo from M_stellar:
 
 **Fig 3.** The star formation efficiency derived from Stefan's catalogue. The M*-Mhalo relation looks wrong (at least for low mass halos).
 
-So how can we infer what the true M*-Mhalo errors will be? Behroozi et al. Gives an M*-M_halo relation inferred from abundance matching. I've inverted Behroozi et al.'s relation to generate M* from M_Halo (with a scatter of 0.15 dex on the final M* - as given by Behroozi et al.), and then I use Behroozi et al.'s relation to go back to the M_halo.
+So how can we infer what the true M*-Mhalo errors will be? Behroozi et al. Gives an M\*-M_halo relation inferred from abundance matching. I've inverted Behroozi et al.'s relation to generate M* from M_Halo (with a scatter of 0.15 dex on the final M* - as given by Behroozi et al.), and then I use Behroozi et al.'s relation to go back to the M_halo.
 
 ![behroozi scatter](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Scatter/kappaBehrooziScatter15.png)
 
