@@ -23,13 +23,15 @@ Of course, adding a scatter to halo masses also introduces an error on the kappa
 Reconstructing M_Halo from M_stellar:
 ![star efficiency](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Scatter/starformationefficiency.png)
 
-Stefan's catalogue's M*-Mhalo relation looks wrong (at least for low mass halos).
+**Fig 3. ** The star formation efficiency derived from Stefan's catalogue. The M*-Mhalo relation looks wrong (at least for low mass halos).
 
 So how can we infer what the true M*-Mhalo errors will be? Behroozi et al. Gives an M*-M_halo relation inferred from abundance matching. I've inverted Behroozi et al.'s relation to generate M* from M_Halo (with a scatter of 0.15 dex on the final M* - as given by Behroozi et al.), and then I use Behroozi et al.'s relation to go back to the M_halo.
 
 ![behroozi scatter](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Scatter/kappaBehrooziScatter15.png)
 
-**Fig 3.** The reconstructed kappa distribution, derived from reconstructing M* using the true M_Halo and Behroozi relation and then reconstructing M_Halo.
+**Fig 4.** The reconstructed kappa distribution, derived from reconstructing M* using the true M_Halo and Behroozi relation and then reconstructing M_Halo.
+
 
 ![behroozi scatter](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Scatter/kappaBehrooziScatter30.png)
-**Fig 4.** As Fig 3, but adding a 0.15 dex scatter to M*_observed. (The observed stellar mass will also have some scatter from the true stellar mass, hence the additional 0.15dex scatter.) This gives a total M* scatter of 0.15 dex from the Behroozi relation, and 0.15 dex from observations (add in quadrature).
+
+**Fig 5.** As Fig 4, but adding a 0.15 dex scatter to M*_observed. (The observed stellar mass will also have some scatter from the true stellar mass, hence the additional 0.15dex scatter.) This gives a total M* scatter of 0.15 dex from the Behroozi relation, and 0.15 dex from observations (add in quadrature).
