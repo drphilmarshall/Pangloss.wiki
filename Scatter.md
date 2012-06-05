@@ -1,6 +1,6 @@
 As we saw [before](https://github.com/drphilmarshall/Pangloss/wiki/Smooth-component:-solved%3F), It's possible to reconstruct kappa_hilbert fairly well.
 
-Stefan has told us that his scheme for combining kappas is simply to add them, (neglecting any knowledge of strong lensing).
+Stefan has told us that his scheme for combining kappas is simply to add them, (neglecting any knowledge of strong lensing). I use this method for combining kappas in the following plots, but it seems that how we combine kappas produces only a small affect.
 
 ![kappa_additive](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Scatter/kappa_additive.png)
 
