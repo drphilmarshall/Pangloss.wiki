@@ -4,7 +4,7 @@ Stefan has told us that his scheme for combining kappas is simply to add them, (
 
 ![kappa_additive](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Scatter/kappa_additive.png)
 
-Fig 1. Reconstructing kappa for each halo and adding linearly. This seems to be no better or worse at recovering kappa_hilbert compared to kappa_keeton. It seems we can't beat the ~0.25 error on kappa_reconstruction - kappa_hilbert and it seems that the difference doesnt come from our method of summing kappas. 
+Fig 1. Reconstructing kappa for each halo and summing them. This seems to be no better or worse at recovering kappa_hilbert compared to kappa_keeton. It seems we can't beat the ~0.25 error on kappa_reconstruction - kappa_hilbert and it seems that the difference doesnt come from our method of summing kappas. 
 
 How much worse do we do if we introduce a scatter to the Halo mass and Halo concentrations?
 ***
