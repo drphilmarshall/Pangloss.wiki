@@ -1,6 +1,12 @@
 As we saw [before](https://github.com/drphilmarshall/Pangloss/wiki/Smooth-component:-solved%3F), It's possible to reconstruct kappa_hilbert fairly well.
 
-But what happens if I introduce a scatter to the Halo mass and Halo concentrations?
+Stefan has told us that his scheme for combining kappas is simply to add them, (neglecting any knowledge of strong lensing).
+
+![kappa_additive](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Scatter/kappa_additive.png)
+
+Fig 1. Reconstructing kappa for each halo and adding linearly. This seems to be no better or worse at recovering kappa_hilbert compared to kappa_keeton. It seems we can't beat the ~0.25 error on kappa_reconstruction - kappa_hilbert and it seems that the difference doesnt come from our method of summing kappas. 
+
+How much worse do we do if we introduce a scatter to the Halo mass and Halo concentrations?
 ***
 Adding a scatter to the halo concentration relation is effectively irrelevant - this is understandable, since we aren't reconstructing from concentration_truth, but from the best fit halo Mass-concentration relationship of Neto et al.
 ***
