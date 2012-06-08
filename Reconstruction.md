@@ -23,4 +23,4 @@ Active investigators: Tom, Phil supported by Stefan
 
 * **Scatter on the Halo Mass decreases the accuracy of kappa reconstruction.** We've investigated the effects of introducing scatter to the halo mass. Stefan's catalogue has an *interesting* M*-Mhalo relation, so we use Behroozi et al. instead. [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/Scatter) . _TC 2012-06-05_ 
 
-* ** This week ** [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/satellites)
+* **This week.** [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/satellites)
