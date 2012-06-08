@@ -5,3 +5,7 @@
 1. Satellites don't contribute much mass, but they often contribute a significant amount of the convergence. Why? Satellites aren't that common in the simulation, they aren't very massive, so how can they still be important? Could it be because kappa is dominated by a small number of halos, and the rest is incremental?
 
 2. Off central halos are rare and don't contain much of the total mass, and so don't often affect the kappa distribution.
+
+***
+So how many halos are genuinely important?
+
