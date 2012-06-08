@@ -13,6 +13,8 @@ Active investigators: Tom, Phil supported by Stefan
 
 ## Progress:
 
+[Outline of the Paper](https://github.com/drphilmarshall/Pangloss/wiki/Paper-Draft)
+
 * **MS lightcone exploration is underway:** we have initial curves of growth and kappa PDFs, using the Keeton approximation. We see a few galaxies dominate the convergence from within 1 arcminute from the line of sight, but also significant contributions from galaxies outside this aperture. The smooth mass component and correct distances are already a concern. _TC, PJM 2012-04-10_  [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction-Progress-2012-04-10)
 
 * **Light cone reconstructions from halo (not photometric) catalogs:** based on the halo information in the catalogs, we have been "reconstructing" the external convergence at the lightcone centre, still within the Keeton approximation. The [halo truncation radius](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction-Progress-2012-04-24) is a key parameter. The mass budget is not yet balanced in these reconstructions - we have a strategy for dealing with the [smooth component](https://github.com/drphilmarshall/Pangloss/wiki/The-Problem-of-the-Smooth-Component). _TC, PJM 2012-04-24_ 
@@ -21,3 +23,4 @@ Active investigators: Tom, Phil supported by Stefan
 
 * **Scatter on the Halo Mass decreases the accuracy of kappa reconstruction.** We've investigated the effects of introducing scatter to the halo mass. Stefan's catalogue has an *interesting* M*-Mhalo relation, so we use Behroozi et al. instead. [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/Scatter) . _TC 2012-06-05_ 
 
+* ** This week ** [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/satellites)
