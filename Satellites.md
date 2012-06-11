@@ -9,4 +9,4 @@
 ***
 So how many halos are genuinely important?
 
-![important halos](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/howmanyhalosareimportant.png)
+![important halos](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/howmanyareimportant.png)
