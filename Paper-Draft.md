@@ -13,13 +13,13 @@ The original questions:
 What is the problem - reconstructing kappa. Why is this problem relevant? Time delay distances. Magnification. Previous work on environments. Hilbert et al.'s raytracing. Why Hilbert et al. is no longer sufficient. Aims of the paper.
 
 **Theoretical Background:**
-The mass sheet degeneracy - how kappa is degenerate in strong lens models (and magnifications). Weak lensing by NFW halos. Production of the MS halo catalogue. Combining kappas. Raytracing through n-body particles as 'truth'. Generating halos from virial masses. 
+The mass sheet degeneracy - how kappa is degenerate in strong lens models (and magnifications). Weak lensing by NFW halos. Combining kappas.
 
 **The problem of voids:**
 Why simply reconstructing doesn't balance the mass budget. How voids produce a negative kappa. How we correct for voids. Reasonable, but unphysical nature of this approach.
 
 **Reconstructing kappa with perfect knowledge of halo mass and redshift**
-Why truncation is necessary. Why truncation choice is unimportant. How deep and wide does a reconstruction need to go? - where does the kappa come from? close to the LoS? Bright objects? How many objects are important?.
+Production of the MS halo catalogue. Raytracing through n-body particles as 'truth'. Generating halos from virial masses. Why truncation is necessary. Why truncation choice is unimportant. How deep and wide does a reconstruction need to go? - where does the kappa come from? close to the LoS? Bright objects? How many objects are important?.
 
 **Reconstructing kappa with imperfect knowledge of halo mass and redshift**
 How is the kappa inference blurred by uncertainty on halo mass and redshift.
