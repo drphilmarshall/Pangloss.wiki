@@ -7,4 +7,18 @@ The original questions:
 * Can the Hilbert (ray-traced) convergence be recovered by halo model lightcone reconstruction? With what scatter and bias? Which recipes are the dominant sources of these uncertainties?
 
 
-Outline of the paper:
+***Outline of the paper:***
+
+**Introduction:**
+What is the problem - reconstructing kappa. Why is this problem relevant? Time delay distances. Magnification. Previous work on environments. Hilbert et al.'s raytracing. Why Hilbert et al. is no longer sufficient. Aims of the paper.
+
+**Theoretical Background:**
+The mass sheet degeneracy - how kappa is degenerate in strong lens models (and magnifications). Weak lensing by NFW halos. Production of the MS halo catalogue. Combining kappas. Raytracing through n-body particles as 'truth'.
+
+**The problem of voids:**
+Why simply reconstructing doesn't balance the mass budget. How voids produce a negative kappa. How we correct for voids. Reasonable, but unphysical nature of this approach.
+
+**Reconstructing kappa with perfect knowledge of halo mass and redshift**
+Generating halos from masses. Why truncation is necessary. Why truncation choice is unimportant.
+
+**Reconstructing kappa with imperfect knowledge of halo mass and redshift**
