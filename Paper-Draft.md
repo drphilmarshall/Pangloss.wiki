@@ -22,3 +22,6 @@ Why simply reconstructing doesn't balance the mass budget. How voids produce a n
 Why truncation is necessary. Why truncation choice is unimportant. How deep and wide does a reconstruction need to go? - where does the kappa come from? close to the LoS? Bright objects? How many objects are important?.
 
 **Reconstructing kappa with imperfect knowledge of halo mass and redshift**
+How is the kappa inference blurred by uncertainty on halo mass and redshift.
+
+**Discussion**
