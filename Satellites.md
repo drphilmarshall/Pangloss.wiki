@@ -1,3 +1,5 @@
+**Fig 0.** Correction from last week. Adding kappas is _much_ better at reconstructing kappa_hilbert than anything I've done before. (But note, kappa_hilbert isn't necessarily the quantity that is degenerate with time delay distances, we need to look into this. This is an important concern even if halo reconstruction doesn't work out in the end.)
+
 ![Satellites ](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/Contributions.png)
 
 **Fig. 1.** Proportion of kappa, mass and number contributed by galaxies different types of galaxy (central, satellite, or non-central) for 1000 LoS of reconstruction radius 3 arcmin. For all LoS (left) kappa>0.03 LoS (middle) and kappa<0.0 LoS (right).
