@@ -24,4 +24,6 @@ Production of the MS halo catalogue. Raytracing through n-body particles as 'tru
 **Reconstructing kappa with imperfect knowledge of halo mass and redshift**
 How is the kappa inference blurred by uncertainty on halo mass and redshift.
 
+**Cosmological applications** (possibly a second paper?) improvements on Time delays? Magnifications of Supernovae?
+
 **Discussion**
