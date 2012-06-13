@@ -24,6 +24,10 @@ Production of the MS halo catalogue. Raytracing through n-body particles as 'tru
 **Reconstructing kappa with imperfect knowledge of halo mass and redshift**
 How is the kappa inference blurred by uncertainty on halo mass and redshift.
 
+**Reconstructing individual Lines of Sight** The kappa pdf for an individual LoS vs the kappa pdf from N_45 for the same LoS. (plus Zach's preferred measure, when it arrives.) Why the reconstruction is a better measure (if it is !?!)
+
+
+
 **Cosmological applications** (possibly a second paper?) improvements on Time delays? Magnifications of Supernovae?
 
 **Discussion**
