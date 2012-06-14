@@ -1,4 +1,5 @@
 ![Kappa add](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/kappaHILBERT.png)
+
 **Fig 1.** Correction from last week. Adding kappas is _much_ better at reconstructing kappa_hilbert than anything I've done before. (But note, kappa_hilbert isn't necessarily the quantity that is degenerate with time delay distances, we need to look into this. This is an important concern even if halo reconstruction doesn't work out in the end.)
 
 ![Satellites](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/Contributions.png)
