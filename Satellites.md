@@ -8,6 +8,8 @@
 
 1. Satellites don't contribute much mass, but they often contribute a significant amount of the convergence. Why? Satellites aren't that common in the simulation, they aren't very massive, so how can they still be important? Could it be because kappa is dominated by a small number of halos, and the rest is incremental?
 
+If you don't include satellites, the scatter in figure 1 goes up from 0.014 to 0.021.
+
 ***
 So how many halos are genuinely important?
 
@@ -27,6 +29,6 @@ Last time we discussed issues with reconstructing halo mass from stellar mass. T
 
 **Fig. 5.** Reconstruction of kappa, using Stefan's stellar masses, and the Behroozi relation to go from stellar mass to halo mass. No scatter is used on the Behroozi relation (although it isn't clear that a scatter is necessary)
 
-But the Behroozi relation isn't valid for Satellites. As we saw before, satellites are sometimes important, though rarely dominant. Perhaps we can make a better reconstruction if we treat satellites separately to centrals - coming soon to a telecon near you ...
+But the Behroozi relation isn't valid for Satellites. As we saw before, satellites are sometimes important, though rarely dominant. Perhaps we can make a better reconstruction if we treat satellites separately to centrals - coming soon to a telecon near you! But we already know that treating them like centrals is a better approximation than not reconstructing satellites.
 
 
