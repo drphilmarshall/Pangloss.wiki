@@ -13,7 +13,7 @@ So how many halos are genuinely important?
 
 ![log kappa](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/kaphist1.png)
 
-**Fig. 3.** Histogram of log(kappa) from each of the halos along 1000 LoS, within 3 arcmin. Most halos in the cone don't contribute anything to the kappa.
+**Fig. 3.** Histogram of log(kappa) from each of the halos along 1000 LoS, within 3 arcmin. Most halos in the cone don't contribute anything to the kappa. (Assuming truncation at 3 R_vir.)
 
 ![important halos](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/howmanyareimportant1.png)
 
