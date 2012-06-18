@@ -27,10 +27,6 @@ Last time we discussed issues with reconstructing halo mass from stellar mass. T
 
 **Fig. 5.** Reconstruction of kappa, using Stefan's stellar masses, and the Behroozi relation to go from stellar mass to halo mass. No scatter is used on the Behroozi relation (although it isn't clear that a scatter is necessary)
 
-But the Behroozi relation isn't valid for Satellites. As we saw before, satellites are sometimes important, though rarely dominant. Reconstructing only the central halos (from the stellar masses) and giving the satellites their true M_Subhalo (from Stefan's catalogue), doesn't decrease the scatter compared to Fig 3.
-
-![Scattered Mstar]()
-
-**Fig. 5.** As Fig 4. but with a 0.15 dex scatter on Stefan's stellar masses.
+But the Behroozi relation isn't valid for Satellites. As we saw before, satellites are sometimes important, though rarely dominant. Perhaps we can make a better reconstruction if we treat satellites separately to centrals - coming soon to a telecon near you ...
 
 
