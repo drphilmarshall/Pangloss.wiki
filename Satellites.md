@@ -1,8 +1,8 @@
 ![Kappa add](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/kappaHILBERT.png)
 
-**Fig 1.** Correction from last week. Adding kappas is _much_ better at reconstructing kappa_hilbert than anything I've done before. (But note, kappa_hilbert isn't necessarily the quantity that is degenerate with time delay distances, we need to look into this. This is an important concern even if halo reconstruction doesn't work out in the end.)
+**Fig 1.** Correction from last week. Adding kappas is _much_ better at reconstructing kappa_hilbert than anything I've done before. (But note, kappa_hilbert isn't necessarily the quantity that is degenerate with time delay distances, we need to look into this. This is an important concern even if halo reconstruction doesn't work out in the end.). (There is now a concern over the smooth component but I will postpone that discussion till next time.)
 
-![Satellites](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/Contributions.png)
+![Satellites](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/contributions1.png)
 
 **Fig. 2.** Proportion of kappa, mass and number contributed by galaxies different types of galaxy (central or satellite) for 1000 LoS of reconstruction radius 3 arcmin. These are for all for all LoS, but they are very similar if you make high and low kappa cut. A 3rd type of galaxy is not shown here "halos with no central galaxy".
 
@@ -11,16 +11,21 @@
 ***
 So how many halos are genuinely important?
 
-![important halos](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/howmanyareimportant.png)
-**Fig. 3.** Histogram of nummber of 'important' halos along 1000 LoS. Important is defined as contributing an individual kappa greater than the threshold shown in the legend.
+![log kappa](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/howmanyareimportant1.png)
+
+**Fig. 3.** Histogram of log(kappa) from each of the halos along 1000 LoS, within 3 arcmin. Most halos in the cone don't contribute anything to the kappa.
+
+![important halos](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/howmanyareimportant1.png)
+
+**Fig. 4.** Histogram of number of 'important' halos along 1000 LoS. Important is defined as contributing an individual kappa greater than the threshold shown in the legend.
 
 ***
 **Scatter in Halo Mass**
 Last time we discussed issues with reconstructing halo mass from stellar mass. Tommaso asked to see what happens if we take the stellar masses and use the Behroozi relation to infer halo mass: 
 
-![Behroozi stellar masses](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/kappaBehrooziStellartoHalo.png)
+![Behroozi stellar masses](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/kappaBehroozi.png)
 
-**Fig. 4.** Reconstruction of kappa, using Stefan's stellar masses, and the Behroozi relation to go from stellar mass to halo mass. No scatter is used on the Behroozi relation (although it isn't clear that a scatter is necessary)
+**Fig. 5.** Reconstruction of kappa, using Stefan's stellar masses, and the Behroozi relation to go from stellar mass to halo mass. No scatter is used on the Behroozi relation (although it isn't clear that a scatter is necessary)
 
 But the Behroozi relation isn't valid for Satellites. As we saw before, satellites are sometimes important, though rarely dominant. Reconstructing only the central halos (from the stellar masses) and giving the satellites their true M_Subhalo (from Stefan's catalogue), doesn't decrease the scatter compared to Fig 3.
 
