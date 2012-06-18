@@ -27,7 +27,7 @@ Last time we discussed issues with reconstructing halo mass from stellar mass. T
 
 ![Behroozi stellar masses](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/kappaBehroozi.png)
 
-**Fig. 5.** Reconstruction of kappa, using Stefan's stellar masses, and the Behroozi relation to go from stellar mass to halo mass. No scatter is used on the Behroozi relation (although it isn't clear that a scatter is necessary)
+**Fig. 5.** Reconstruction of kappa, using Stefan's stellar masses, and the Behroozi relation to go from stellar mass to halo mass. No scatter is used on the Behroozi relation, or on the observed stellar masses.
 
 But the Behroozi relation isn't valid for Satellites. As we saw before, satellites are sometimes important, though rarely dominant. Perhaps we can make a better reconstruction if we treat satellites separately to centrals - coming soon to a telecon near you! But we already know that treating them like centrals is a better approximation than not reconstructing satellites.
 
