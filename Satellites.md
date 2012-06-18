@@ -1,4 +1,4 @@
-![Kappa add](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/kappaHILBERT.png)
+![Kappa add](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/kappaADD.png)
 
 **Fig 1.** Correction from last week. Adding kappas is _much_ better at reconstructing kappa_hilbert than anything I've done before. (But note, kappa_hilbert isn't necessarily the quantity that is degenerate with time delay distances, we need to look into this. This is an important concern even if halo reconstruction doesn't work out in the end.). (There is now a concern over the smooth component but I will postpone that discussion till next time.)
 
@@ -11,7 +11,7 @@
 ***
 So how many halos are genuinely important?
 
-![log kappa](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/howmanyareimportant1.png)
+![log kappa](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/kaphist1.png)
 
 **Fig. 3.** Histogram of log(kappa) from each of the halos along 1000 LoS, within 3 arcmin. Most halos in the cone don't contribute anything to the kappa.
 
