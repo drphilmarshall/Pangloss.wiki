@@ -29,10 +29,10 @@ Last time we discussed issues with reconstructing halo mass from stellar mass. T
 
 **Fig. 5.** Reconstruction of kappa, using Stefan's stellar masses, and the Behroozi relation to go from stellar mass to halo mass. No scatter is used on the Behroozi relation, or on the observed stellar masses. The are few halos where the mass is significantly overestimated by the Behroozi relation, which in turn overestimates kappa_add. 
 
-But the Behroozi relation isn't valid for satellites, and it's the most (stellar) massive of these satellites that are causing the problem. As we saw before, satellites are sometimes important, though rarely dominant. Perhaps we can make a better reconstruction if we treat satellites separately to centrals? If I only 
+But the Behroozi relation isn't valid for satellites, and it's the most (stellar) massive of these satellites that are causing the problem. As we saw before, satellites are sometimes important, though rarely dominant. Perhaps we can make a better reconstruction if we treat satellites separately to centrals? If I only reconstruct the centrals I get this:
 
 ![Behroozi stellar masses](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/Behroozicentrals.png)
 
-**Fig. 6.** As figure 5, but only reconstructing centrals - satellites are ignored.
+**Fig. 6.** As figure 5, but only reconstructing centrals - satellites are ignored. It's better to ignore satellites than to reconstruct if you're going to get their masses badly wrong.
 
-Conclusions. We need to use the same abundance matching relation as was used to create the stellar masses in the catalogues, and satellites have to be treated separately from central galaxies.
+Conclusions. We need to use the same abundance matching relation as was used to create the stellar masses in the catalogues, and satellites have to be treated separately from central galaxies. We'll need a group finder.
