@@ -25,10 +25,10 @@ So how many halos are genuinely important?
 **Scatter in Halo Mass**
 Last time we discussed issues with reconstructing halo mass from stellar mass. Tommaso asked to see what happens if we take the stellar masses and use the Behroozi relation to infer halo mass: 
 
-![Behroozi stellar masses](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/kappaBehroozi.png)
+![Behroozi stellar masses](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/fig1.png)
 
-**Fig. 5.** Reconstruction of kappa, using Stefan's stellar masses, and the Behroozi relation to go from stellar mass to halo mass. No scatter is used on the Behroozi relation, or on the observed stellar masses.
+**Fig. 5.** Reconstruction of kappa, using Stefan's stellar masses, and the Behroozi relation to go from stellar mass to halo mass. No scatter is used on the Behroozi relation, or on the observed stellar masses. The are few halos where the mass is significantly overestimated by the Behroozi relation, which in turn overestimates kappa_add.
 
-But the Behroozi relation isn't valid for Satellites. As we saw before, satellites are sometimes important, though rarely dominant. Perhaps we can make a better reconstruction if we treat satellites separately to centrals - coming soon to a telecon near you! But we already know that treating them like centrals is a better approximation than not reconstructing satellites.
+But the Behroozi relation isn't valid for Satellites, and it's the most (stellar) massive of these satellites that are causing the problem. As we saw before, satellites are sometimes important, though rarely dominant. Perhaps we can make a better reconstruction if we treat satellites separately to centrals - coming soon to a telecon near you! But we already know that treating them like centrals is a better approximation than not reconstructing satellites.
 
 
