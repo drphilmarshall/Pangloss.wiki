@@ -35,4 +35,8 @@ But the Behroozi relation isn't valid for satellites, and it's the most (stellar
 
 **Fig. 6.** As figure 5, but only reconstructing centrals - satellites are ignored. It's better to ignore satellites than to reconstruct if you're going to get their masses badly wrong. 
 
-Conclusions. We need to use the same abundance matching relation as was used to create the stellar masses in the catalogues, and satellites have to be treated separately from central galaxies. We'll need a group finder.
+Conclusions. We need to use the same abundance matching relation as was used to create the stellar masses in the catalogues, and satellites have to be treated separately from central galaxies. We'll probably need a group finder.
+
+![Behroozi stellar masses](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/comparison.png)
+
+**Fig 7.** A combination of Figures 1 and 5 .
