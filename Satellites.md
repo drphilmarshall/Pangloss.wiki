@@ -27,7 +27,7 @@ Last time we discussed issues with reconstructing halo mass from stellar mass. T
 
 ![Behroozi stellar masses](http://www.ast.cam.ac.uk/~tcollett/Pangloss/Satellites/rsz_behrooziall.png)
 
-**Fig. 5.** Reconstruction of kappa, using Stefan's stellar masses, and the Behroozi relation to go from stellar mass to halo mass. No scatter is used on the Behroozi relation, or on the observed stellar masses. The are few halos where the mass is significantly overestimated by the Behroozi relation, which in turn overestimates kappa_add. (You can't read too much into the values of the scatter - they fluctuate significantly if any of the 1000 LoS get close to the few halos that are overestimated by 2 orders of magnitude)
+**Fig. 5.** Reconstruction of kappa, using Stefan's stellar masses, and the Behroozi relation to go from stellar mass to halo mass. No scatter is used on the Behroozi relation, or on the observed stellar masses. The are few halos where the mass is significantly overestimated by the Behroozi relation, which in turn overestimates kappa_add. (I haven't shown the values of the scatter - they fluctuate significantly if any of the 1000 LoS get close to the few halos that are overestimated by 2 orders of magnitude)
 
 But the Behroozi relation isn't valid for satellites, and it's the most (stellar) massive of these satellites that are causing the problem. As we saw before, satellites are sometimes important, though rarely dominant. Perhaps we can make a better reconstruction if we treat satellites separately to centrals? If I only reconstruct the centrals I get this:
 
