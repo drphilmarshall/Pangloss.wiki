@@ -6,9 +6,9 @@
 
 **Fig. 2.** Proportion of kappa, mass and number contributed by galaxies different types of galaxy (central or satellite) for 1000 LoS of reconstruction radius 3 arcmin. These are for all for all LoS, but they are very similar if you make high and low kappa cut. A 3rd type of galaxy is not shown here "halos with no central galaxy".
 
-1. Satellites don't contribute much mass, but they often contribute a significant amount of the convergence. Why? Satellites aren't that common in the simulation, they aren't very massive, so how can they still be important? Could it be because kappa is dominated by a small number of halos, and the rest is incremental?
+1. Satellites don't contribute much mass, but theysometimes contribute a significant amount of the convergence. Why? Satellites aren't that common in the simulation, they aren't very massive, so how can they still be important? Could it be because kappa is dominated by a small number of halos, and the rest is incremental?
 
-If you don't include satellites, the scatter in figure 1 goes up from 0.014 to 0.021.
+If you don't include satellites, the scatter in figure 1 goes up from 0.014 to 0.021. So we do need to reconstruct them.
 
 ***
 So how many halos are genuinely important?
