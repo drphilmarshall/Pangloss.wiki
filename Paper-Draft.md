@@ -8,7 +8,7 @@ The original questions:
 ***Outline of the paper:***
 
 **Introduction:**
-What is the problem - reconstructing kappa. Why is this problem relevant? Time delay distances. Magnification. Previous work on environments: _Auger, Momcheva, others_. Hilbert et al.'s raytracing _plus Fassnacht & Koopmans density, Suyu et al's kappa pdf_. _Why this approach may be insufficient - information provided in future surveys_. _Questions asked in this paper._
+What is the problem - reconstructing kappa. Why is this problem relevant? Time delay distances. Magnification. Previous work on environments: Auger, Momcheva, others. Hilbert et al.'s raytracing plus Fassnacht & Koopmans density, Suyu et al's kappa pdf. Why this approach may be insufficient - information provided in future surveys. Questions asked in this paper.
 
 **Theoretical Background:**
 * The mass sheet degeneracy - how kappa is degenerate in strong lens models (and magnifications). Weak lensing by NFW halos. 
