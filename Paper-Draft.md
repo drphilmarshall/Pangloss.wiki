@@ -30,11 +30,11 @@ Can use the ideal reconstruction to ask:
 * What error is made by considering subsets of available objects?
 
 **Reconstructing kappa with imperfect knowledge of halo mass and redshift**
-Consider three sources of scatter in the halo model: zphot, M*|zphot, and Mhalo|M*,zphot.
+Consider three sources of scatter in the halo model: zphot, Mstar|zphot, and Mhalo|Mstar,zphot.
 Mechanism for including scatter in model: draw samples from PDFs. Result is not one predicted kappa, but one P(kappa) for each lightcone. This is what is required by single-lens analyses. We can draw samples from this PDF and ask:
-* How is the kappa inference offset and blurred by uncertainty on redshift, M* and Mhalo?
-* What is the effect of using the wrong M*-Mhalo relation?
-* How sensitive is reconstruction to zphot and M* error, by comparison?
+* How is the kappa inference offset and blurred by uncertainty on redshift, Mstar and Mhalo?
+* What is the effect of using the wrong Mstar-Mhalo relation?
+* How sensitive is reconstruction to zphot and Mstar error, by comparison?
 
 **Impact on Time Delay Distances** 
 Folding the kappa uncertainties into time delay distance uncertainties. Toy model: same zl and zs, allows simple product of pdfs to obtain estimate of P(D). 
