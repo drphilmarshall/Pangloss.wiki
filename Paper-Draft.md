@@ -5,7 +5,7 @@ The original questions:
 * Can the Hilbert (ray-traced) convergence be recovered by halo model lightcone reconstruction? With what scatter and bias? Which recipes are the dominant sources of these uncertainties?
 
 
-## Outline of the paper:
+## Paper Outline:
 
 **Introduction:**
 What is the problem - reconstructing kappa. Why is this problem relevant? Time delay distances. Magnification. Previous work on environments: Auger, Momcheva, others. Hilbert et al.'s raytracing plus Fassnacht & Koopmans density, Suyu et al's kappa pdf. Why this approach may be insufficient - information provided in future surveys. Questions asked in this paper.
