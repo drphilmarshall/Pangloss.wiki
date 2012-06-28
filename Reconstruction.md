@@ -24,3 +24,5 @@ Active investigators: Tom, Phil supported by Stefan
 * **Scatter on the Halo Mass decreases the accuracy of kappa reconstruction.** We've investigated the effects of introducing scatter to the halo mass. Stefan's catalogue has an *interesting* M*-Mhalo relation, so we use Behroozi et al. instead. [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/Scatter) . _TC 2012-06-05_ 
 
 * **Satellites and abundance matching.** We've investigated the kappa contribution coming from satellites - it can be significant, and it's very hard to reconstruct satellite halo masses with abundance matching. [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/satellites). _TC 2012-06-18_ 
+
+* **Kappa pdfs for lightcones.** We've tested what happens when halo mass errors are introduced. For most lightcones, there is only a weak dependence on the inferred halo mass, but that's not always the case. [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/Lightcone-PDFs) _TC 2012-06-28_ 
