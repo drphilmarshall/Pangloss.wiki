@@ -19,11 +19,11 @@ Using the method outlined above, we can repeatedly draw stellar masses and halo 
 
 A randomly selected lightcone is shown in Fig 2. and its pdf is shown in Fig 3.
 
-![Mass view](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/massplot.png)
+![Mass view](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/Massplot.png)
 
 **Fig. 2.** The mass distribution near a randomly selected lightcone. Every halo in the the lightcone is shown, with their centres shown in red (centre defined as r < the NFW scale radius), and the outer regions shown in blue (out to r = 3*R_vir, where we truncate). Any halo that is individually contributing a kappa>0.0001 has a black dot at its centre.
 
-![Kappa pdf](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/singlepdf.png)
+![Kappa pdf](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/Singlepdf.png)
 
 **Fig. 3.** P(Kappa) for the lightcone shown in Fig. 2. Following the method laid out above. This pdf assumes no redshift errors. [Interestingly, this pdf looks very similar to the pdf from lots of randomly selected lightcones. But it is definitely the right pdf!]
 
