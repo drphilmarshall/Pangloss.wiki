@@ -37,7 +37,7 @@ But was that lightcone a typical lightcone? How do the pdfs look for lots of lig
 
 Clearly some Lines of sight are harder to reconstruct than others. But are there observable properties, that can tell us if the LoS will be hard to reconstruct or not?
 
-![widths vs mean](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/half68vskappa.png)
+![widths vs mean](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/half68vsKappa.png)
 
 **Fig. 4.** The widths of the kappa pdfs vs the mean of the pdfs. For low kappa, the width is dominated by the intrinsic scatter term added for the scatter on kappa_hilbert-kappa_reconstruct_truth, whereas high kappa LoS show larger widths - they have more mass on them so they are harder to reconstruct.
 
