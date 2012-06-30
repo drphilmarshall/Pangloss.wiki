@@ -46,7 +46,9 @@ Clearly some Lines of sight are harder to reconstruct than others. But are there
 **Conclusions**
 
 1) Not many halos are important
+
 2) If we can get spectroscopic redshifts for those few halos, then we can reconstruct fairly tight pdfs.
+
 3) Large kappa LoS are much harder to accurately reconstruct than small kappa LoS. If you are very close to a halo, then small uncertainties in the halo mass become large uncertainties in the reconstructed kappa.
 
 BUT. No photo-z uncertainties so far. AND assumed all halos with mass over 10^10 follow the Behroozi relation. (I then trimmed out the halos with Mstar <10^7, since I felt this was pushing the Behroozi relation too far, so it's really a limit on Mhalo of about 10^10.5 - halos below this were not reconstructed. [possible room for improvement?])
