@@ -7,10 +7,10 @@ Firstly we take the true halo mass from the catalogues, and generate a stellar m
 From this observed stellar mass, we draw a halo mass, using the inverted Behroozi relation. P(Mhalo|Mstar)~ P(Mstar|Mhalo)*P(Mhalo) where P(Mhalo) is taken from the catalogue. (All of these relations are evaluated at the redshift of the object. The halo mass function is binned up into dz = 0.2, and the halo mass function in each redshift bin is fitted as a powerlaw.) The inverted Behroozi relation is shown in Fig. 1b.
 
 ![The behroozi relation](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/Behroozi.png)
-![The inverted Behroozi relation](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/BehrooziInverse.png)
+
 **Fig. 1a.** The Behroozi relation. P(Mstar|Mhalo)
 
-
+![The inverted Behroozi relation](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/BehrooziInverse.png)
 
 **Fig. 1b.** The Inverted Behroozi relation: P(Mhalo|Mstar). This is created by multiplying the P(Mstar|Mhalo) by P(Mh) and renormalizing along the Mh direction.
 
