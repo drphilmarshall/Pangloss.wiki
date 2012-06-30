@@ -29,11 +29,20 @@ A randomly selected lightcone is shown in Fig 2. and its pdf is shown in Fig 3.
 
 ***
 
-But was that lightcone a typical lightcone? How do the pdfs look for lots of lightcones? The pdfs are  non-Gaussian, but here we summarize them as a histograms of the standard deviation of each pdf. 
+But was that lightcone a typical lightcone? How do the pdfs look for lots of lightcones? The pdfs are  non-Gaussian, (long tail: realizations where the mass of a nearby halo is overestimated) so I summarize the widths of the pdfs here as half of the 68% confidence level.
 
-**Fig. 3.** The distribution of the width of the pdfs.
+![kappa widths](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/half68.png)
 
-**Fig. 4.** Which cones are hard to reconstruct? which are easy?
+**Fig. 3.** The distribution of the width of the pdfs for 1000 realizations of 1000 different lines of sight. Width is defined as half of the interval containing the central 68% of the samples. One sample with a width of 0.17 is not shown here.
+
+Clearly some Lines of sight are harder to reconstruct than others. But are there observable properties, that can tell us if the LoS will be hard to reconstruct or not?
+
+![widths vs mean](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/half68vskappa.png)
+
+**Fig. 4.** The widths of the kappa pdfs vs the mean of the pdfs. For low kappa, the width is dominated by the intrinsic scatter term added for the scatter on kappa_hilbert-kappa_reconstruct_truth, whereas high kappa LoS show larger widths - they have more mass on them so they are harder to reconstruct.
+
+
+
 
 
 Note. We have currently given up on the smooth component. We have set mean_kappa to 0, calculated from the kappa for 1000 different reconstructed lightcones.
