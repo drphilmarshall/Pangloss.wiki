@@ -45,7 +45,7 @@ Clearly some Lines of sight are harder to reconstruct than others. But are there
 
 **Conclusions**
 
-1) If we can get spectroscopic redshifts for those few halos, then we can reconstruct fairly tight pdfs. (But remember, not many halos are important, so we don't need too many spectra. And we can pre-estimate the important halos from their colours and photo-z)
+1) If we can get spectroscopic redshifts for those few halos, then we can reconstruct fairly tight pdfs. (But remember, not many halos are important, so we don't need too many spectra. And we can pre-estimate the important halos from their colours and photo-z) I'll soon be looking at how well we can do with photo-zs only.
 
 2) Large kappa LoS are much harder to accurately reconstruct than small kappa LoS. If you are very close to a halo, then small uncertainties in the halo mass become large uncertainties in the reconstructed kappa.
 
@@ -56,4 +56,4 @@ _TC 2012-30-06_
 
 
 ***
-Note. We have currently given up on the smooth component. We have set mean_kappa to 0, calculated from the kappa for 1000 different reconstructed lightcones.
+Note. We've altered the method for calculating the smooth component - we have set mean_kappa to 0, calculated from the kappa for 1000 different reconstructed lightcones.
