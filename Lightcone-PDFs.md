@@ -42,7 +42,14 @@ Clearly some Lines of sight are harder to reconstruct than others. But are there
 **Fig. 4.** The widths of the kappa pdfs vs the mean of the pdfs. For low kappa, the width is dominated by the intrinsic scatter term added for the scatter on kappa_hilbert-kappa_reconstruct_truth, whereas high kappa LoS show larger widths - they have more mass on them so they are harder to reconstruct.
 
 ***
+Is there a bias in the reconstructions? 
 
+
+
+![widths vs mean](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/bias.png)
+
+
+***
 **Conclusions**
 
 1) If we can get spectroscopic redshifts for those few halos, then we can reconstruct fairly tight pdfs. (But remember, not many halos are important, so we don't need too many spectra. And we can pre-estimate the important halos from their colours and photo-z) I'll soon be looking at how well we can do with photo-zs only.
