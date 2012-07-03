@@ -5,14 +5,16 @@ We replace the MS stellar mass, with one drawn from the Behroozi Mstar-Mhalo rel
 
 First, we take the true halo mass from the catalogues, and generate a stellar mass, according to the Behroozi relation (which has scatter tabulated in his paper). This stellar mass is then given an 'observed' stellar mass which is drawn from a log(Gaussian) centred on the true stellar mass, and width 0.15 dex (as appropriate for galaxies with known redshift). These observed stellar masses are the starting point for our kappa PDF estimation.
 
+![The Behroozi relation.](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/BehrooziConf.png)
+
+**Fig. 1a.** The Behroozi relation, Pr(Mstar|Mhalo). Lines mark the mean, and then enclose 68% and 99% of the conditional probability. We use this to simulate observed stellar masses.
+
+
 ## Inferring Pr(kappa)
 We now invert the Monte Carlo process to generate a plausible Pr(kappa|data).
 
 From the observed stellar masses, we draw a halo mass, using the Inverted Behroozi relation. This relation is derived straightforwardly from the MS catalog, essentially transforming PDFs by Monte Carlo integration. Using the true Mstar and Mhalos from the MS catalog, we can estimate P(Mhalo|Mstar)~ P(Mstar|Mhalo)*P(Mhalo). Note: P(Mhalo) is the halo mass function, and is naturally encoded in the MS catalogue. (Both the Behroozi and Inverted Behroozi relations are evaluated at the redshift of the object. The halo mass function is binned up into dz = 0.2, and the halo mass function in each redshift bin is fitted as a powerlaw.) The Inverted Behroozi relation is shown in Fig. 1b.
 
-![The Behroozi relation.](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/BehrooziConf.png)
-
-**Fig. 1a.** The Behroozi relation, Pr(Mstar|Mhalo). Lines mark the mean, and then enclose 68% and 99% of the conditional probability.)
 
 ![The Inverted Behroozi relation.](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/InvBehrooziConf.png)
 
