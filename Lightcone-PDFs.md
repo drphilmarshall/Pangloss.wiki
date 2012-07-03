@@ -12,7 +12,7 @@ From this observed stellar mass, we draw a halo mass, using the inverted Behrooz
 
 ![The inverted Behroozi relation](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/InvBehrooziConf.png)
 
-**Fig. 1b.** The Inverted Behroozi relation: P(Mhalo|Mstar). This is created by multiplying the P(Mstar|Mhalo) by P(Mh) and renormalizing along the Mh direction.
+**Fig. 1b.** The Inverted Behroozi relation: P(Mhalo|Mstar). This is created by multiplying the P(Mstar|Mhalo) by P(Mh) and renormalizing along the Ms direction.
 
 ***
 Using the method outlined above, we can repeatedly draw stellar masses and halo masses, for the same lightcone, and generate a pdf for kappa. This kappa is then convolved with the typical reconstruction error on kappa_truth-kappa_hilbert (this accounts for the difference between n-body ray tracing, and our N-body NFW halo approach. This error is typically larger than the error from mass reconstruction, but it varies between lightcones - some are much easier to reconstruct than others. [more on this later] )
