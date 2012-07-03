@@ -48,7 +48,7 @@ Is there a bias in the reconstructions?
 
 ![widths vs mean](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/bias.png)
 
-**Fig. 4.** The difference between mean reconstructed kappa and kappa hilbert (both y-axes) plotted against kappa_hilbert (left x-axis) and mean_kappa_reconstruct (right x-axis). There is clearly a bias compared to kappa_hilbert (but this isn't an observable), but the reconstructed mean does not appear biased. The mean value of kappa_hilbert-mean_kappa_reconstruct is 0.0016 - over an order of magnitude less than the scatter.
+**Fig. 5.** The difference between mean reconstructed kappa and kappa hilbert (both y-axes) plotted against kappa_hilbert (left x-axis) and mean_kappa_reconstruct (right x-axis). There is clearly a bias compared to kappa_hilbert (but this isn't an observable), but the reconstructed mean does not appear biased. The mean value of kappa_hilbert-mean_kappa_reconstruct is 0.0016 - perfectly reasonable given 1000 samples and kappa_reconstruct having typical widths of ~0.03.
 
 I (TC) take the results of Fig 4. to mean that kappa_hilbert still includes some physics that we aren't including, but that the reconstruction process isn't fundamentally biased.
 
