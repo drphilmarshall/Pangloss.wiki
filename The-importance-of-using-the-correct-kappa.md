@@ -12,3 +12,5 @@ Following Keeton (2003), it is shown that kappa_keeton is the kappa that enters 
 Fig 2. As figure one but shown for 1000 lines of sight that have between 59 and 66 (inclusive) galaxies within 45 arcseconds that have [i+z]/2 magnitudes between 18.5 and 24.5. This roughly corresponds to <N_45>*[1.5+/-0.1].
 
 I've also investigated the bias in reconstructed kappa_add - raytraced kappa_hilbert. When you assume <kappa_rec> = 0, The bias is -0.00014, and there is a statistical error from not reconstructing infinite lines of sight, that goes as ~0.036/sqrt(N), although it's quite skewed until around N = 100.
+
+![bias as a function of kappa_rec](figure)
