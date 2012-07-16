@@ -13,4 +13,6 @@ Fig 2. As figure one but shown for 1000 lines of sight that have between 59 and 
 
 I've also investigated the bias in reconstructed kappa_add - raytraced kappa_hilbert. When you assume <kappa_rec> = 0, The bias is -0.00014, and there is a statistical error from not reconstructing infinite lines of sight, that goes as ~0.036/sqrt(N), although it's quite skewed until around N = 100.
 
-![bias as a function of kappa_rec](figure)
+![bias as a function of kappa_rec](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/isitbiased.png)
+
+Fig 3. A binned version of kappaReconstruction - kappaRay-trace vs kappaReconstruction. (All the bins have at least 100 points)
