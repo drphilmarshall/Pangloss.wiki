@@ -26,3 +26,7 @@ Active investigators: Tom, Phil supported by Stefan
 * **Satellites and abundance matching.** We've investigated the kappa contribution coming from satellites - it can be significant, and it's very hard to reconstruct satellite halo masses with abundance matching. [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/satellites). _TC 2012-06-18_ 
 
 * **Kappa pdfs for lightcones.** We've tested what happens when halo mass errors are introduced. For most lightcones, there is only a weak dependence on the inferred halo mass, but that's not always the case. [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/Lightcone-PDFs) _TC 2012-06-28_ 
+
+
+* **Bias and the need to use the correct kappa formalism** If you are interested in overdense lines of sight <kappa_keeton> is not equal to <kappa_add> We have to get this right. We've also looked at the bias in assuming <kappa>=0 to correct for voids.  [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/The-importance-of-using-the-correct-kappa) _TC 2012-07-13_ 
+
