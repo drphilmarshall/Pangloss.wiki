@@ -15,4 +15,4 @@ I've also investigated the bias in reconstructed kappa_add - raytraced kappa_hil
 
 ![bias as a function of kappa_rec](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/isitbiasedTEST.png)
 
-Fig 3. A binned version of kappaReconstruction - kappaRay-trace vs kappaReconstruction. (All the bins have at least 100 points). There is no significant bias, although clearly the scatter grows with kappaReconstruction.
+Fig 3. A binned version of kappaReconstruction - kappaRay-trace vs kappaReconstruction. There is no significant bias, although clearly the scatter grows with kappaReconstruction.
