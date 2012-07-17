@@ -7,7 +7,7 @@ Fig 1. Reconstructions of (top) kappa_add and (middle) kappa_keeton compared wit
 Following Keeton (2003), it is shown that kappa_keeton is the kappa that enters the mass sheet degeneracy for the image modelling. I think (although I would appreciate someone independent checking) that it's also the correct kappa for the time delays.
 
 
-![The importance of using the correct kappa combination scheme2](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/http://www/~tcollett/Pangloss/pdfs/N45_1.png)
+![The importance of using the correct kappa combination scheme2](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/N45_1.png)
 
 Fig 2. As figure one but shown for 1000 lines of sight that have between 38 and 45 (inclusive) galaxies within 45 arcseconds that have [i+z]/2 magnitudes between 18.5 and 24.5. This roughly corresponds to <N_45>*[1.0+/-0.1].
 
