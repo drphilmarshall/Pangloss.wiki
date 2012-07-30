@@ -16,7 +16,7 @@ Fig 3. A binned version of kappaReconstruction - kappaRay-trace vs kappaReconstr
 
 ***
 
-** Reconstruction Errors **
+**Reconstruction Errors**
 
 
 
