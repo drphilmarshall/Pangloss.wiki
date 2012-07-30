@@ -18,6 +18,13 @@ Fig 3. A binned version of kappaReconstruction - kappaRay-trace vs kappaReconstr
 
 **Reconstruction Errors**
 
+![bias as a function of kappa_rec](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/reconstruction.png)
 
+Fig 4. Scatter plot of reconstructed kappa versus the 68 percent confidence interval on kappa_reconstruction.
+Green shows fixed halo mass, combined with a photoz error = 0.1(1+z).
+Blue shows fixed redshift, and stellar mass uncertainties given by a (log-gaussian) uncertainty of 0.15 dex multiplied with the GSMF of Fontana2006. Red shows photozerror = 0.1(1+z) and (log-gaussian) uncertainty of 0.45 dex multiplied with the GSMF - NOTE this stellar mass uncertainty grows if redshift is unknown.
 
+![bias as a function of kappa_rec](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/reconstructionvsintrinsic.png)
+
+Fig 5. A comparison of the reconstruction error (red points) versus the intrinsic error (black bars).
 
