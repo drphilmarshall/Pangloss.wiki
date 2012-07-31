@@ -28,7 +28,7 @@ Fig 4. Scatter plot of reconstructed kappa versus the 68 percent confidence inte
 Green shows fixed halo mass, combined with a photoz error = 0.1(1+z).
 Blue shows fixed redshift, and stellar mass uncertainties given by a (log-gaussian) uncertainty of 0.15 dex multiplied with the GSMF of Fontana2006. Red shows photozerror = 0.1(1+z) and (log-gaussian) uncertainty of 0.45 dex multiplied with the GSMF - NOTE the stellar mass uncertainty is three times larger than the spec_z case.
 
-![bias as a function of kappa_rec](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/reconstructionvsintrinsic.png)
+![bias as a function of kappa_rec](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/BBB.png)
 
-Fig 5. A comparison of the reconstruction error (red points) versus the intrinsic error (black bars).
+Fig 5. A comparison of the reconstruction error with a SPEC-z (red points) versus the intrinsic error (black bars).
 
