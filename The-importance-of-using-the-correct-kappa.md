@@ -22,7 +22,7 @@ Fig 3. A binned version of kappaReconstruction - kappaRay-trace vs kappaReconstr
 
 **Reconstruction Errors**
 
-![bias as a function of kappa_rec](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/reconstruction.png)
+![bias as a function of kappa_rec](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/AAA.png)
 
 Fig 4. Scatter plot of reconstructed kappa versus the 68 percent confidence interval on kappa_reconstruction.
 Green shows fixed halo mass, combined with a photoz error = 0.1(1+z).
