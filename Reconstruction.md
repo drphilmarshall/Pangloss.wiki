@@ -30,3 +30,5 @@ Active investigators: Tom, Phil supported by Stefan
 
 * **Bias and the need to use the correct kappa formalism.** If you are reconstructing overdense lines of sight < kappa keeton > is not equal to < kappa add >. We have to use the right one. We've also looked at the bias in assuming <kappa>=0 to correct for voids.  [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/The-importance-of-using-the-correct-kappa) _TC 2012-07-13_ 
 
+
+* **Shear, Long tails and B1608**  [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/Shear,-B1608-and-long-tails.) _TC 2012-08-27_ 
