@@ -29,4 +29,4 @@ Taking Zach's data for the B1608 line of sight, we can reconstruct this sight li
 
 ![pdfs and long tails](http://www.ast.cam.ac.uk/~tcollett/Pangloss/shear/cornerplot.png)
 
-**Fig 4**  Reconstruction for B1608. Shear reconstruction too. Orientation of phi is uncertain (not sure what co-ordinate system zach was using). I think it's east through north.
+**Fig 4**  Reconstruction for B1608. Shear reconstruction too. Orientation of phi is east through north.
