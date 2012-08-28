@@ -13,19 +13,20 @@ With our convergence recipe, it is easy to also predict the external shear along
 
 2) The long tails are unphysical - the probability in the tails is much higher than there should be, given the global P(kappa) of the universe
 
-How should we deal with them?
+How should we deal with these questions? An envelope function? Form the joint distribution P(kappa_rec,kappa_ray) and marginalize over P(kappa_rec)?
 
 ![pdfs and long tails](http://www.ast.cam.ac.uk/~tcollett/Pangloss/shear/pdf.png)
 
-**Fig 2**  
+**Fig 2**  Example reconstructions for a random line of sight. Notice the tails. The same zero point is used for all of them: the zero point needed to make mean kappa_reconstruct = 0 given perfect knowledge of halo mass. This is *not necessarily* fair.
 
 ***
 
-Taking the Zach's data for the B1608 line of sight, we can reconstruct this sight line:
-
+Taking Zach's data for the B1608 line of sight, we can reconstruct this sight line:
 
 ![pdfs and long tails](http://www.ast.cam.ac.uk/~tcollett/Pangloss/shear/B1608.png)
 
+**Fig 3**  Reconstruction for B1608. Note that without solving the zeropoint issue we can't be sure that the x scale is correct. I've used the kappa_true correction.
+
 ![pdfs and long tails](http://www.ast.cam.ac.uk/~tcollett/Pangloss/shear/cornerplot.png)
 
-oh look a cornerplot.
+**Fig 4**  Reconstruction for B1608. Shear reconstruction too. Orientation of phi is uncertain (not sure what co-ordinate system zach was using). I think it's east through north.
