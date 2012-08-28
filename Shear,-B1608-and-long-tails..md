@@ -25,7 +25,7 @@ Taking Zach's data for the B1608 line of sight, we can reconstruct this sight li
 
 ![pdfs and long tails](http://www.ast.cam.ac.uk/~tcollett/Pangloss/shear/B1608.png)
 
-**Fig 3**  Reconstruction for B1608. Note that without solving the zeropoint issue we can't be sure that the x scale is correct. I've used the kappa_true correction.
+**Fig 3**  Reconstruction for B1608. Note that without solving the zeropoint issue we can't be sure that the x scale is correct. I've used the correction from 2000 perfect mass reconstructions of 1 arcmin apperture down to i=26.
 
 ![pdfs and long tails](http://www.ast.cam.ac.uk/~tcollett/Pangloss/shear/cornerplot.png)
 
