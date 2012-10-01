@@ -37,7 +37,7 @@ an arcminute of the line of sight
 
 **Figure 5.** 68 % and 95 % contours of the joint distribution
 P(kappa_raytrace, Sum kappa_halos) given a mock reconstruction of our 40000 calibration
-lines of sight. sum_kappa_halos is the median of P(Phalos, Sum kappa_halo)
+lines of sight. Sum kappa_halos is the median of P(Sum kappa_halo)
 given a spectroscopic redshift for each halo. kappa_raytrace and Sum kappa_halos
 are strongly correlated, despite the blurring effect of uncertain
 halo masses.
@@ -59,8 +59,8 @@ observational cost.
 
 ![fig7](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pngfigs/widths2.png)
 
-**Figure 7.** Widths of P(·ext) after a photometric reconstruction
+**Figure 7.** Widths of P(kappa_ext) after a photometric reconstruction
 of all halos within different fields. The different field sizes and
 depths are given in the legend. As the field becomes smaller or
 shallower, fewer halos are being reconstructed and so the width
-of P(·ext) grows.
+of P(kappa_ext) grows.
