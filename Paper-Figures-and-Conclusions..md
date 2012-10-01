@@ -2,6 +2,8 @@ Here are the figures that are in the current draft of the paper.
 
 ##Figures:
 
+**Reconstructions with perfect knowledge of halo mass and redshift**
+
 ![fig1](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pngfigs/truncation_scatter.png)
 
 **Figure 1.** The standard deviation in kappa_reconstruction minus
@@ -33,7 +35,9 @@ kappa_reconstruction minus kappa_raytrace as a function of the limiting radius
 (in arcminutes) beyond which halos are not reconstructed.
 The majority of the convergence comes from halos centred within
 an arcminute of the line of sight
+***
 
+**Reconstructions with imperfect knowledge of halo mass and redshift**
 
 ![fig5](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pngfigs/cornerplot.png)
 
