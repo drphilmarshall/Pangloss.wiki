@@ -1,5 +1,7 @@
 Here are the figures that are in the current draft of the paper. 
 
+##Figures:
+
 ![fig1](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pngfigs/truncation_scatter.png)
 
 **Figure 1.** The standard deviation in kappa_reconstruction minus
@@ -64,3 +66,64 @@ of all halos within different fields. The different field sizes and
 depths are given in the legend. As the field becomes smaller or
 shallower, fewer halos are being reconstructed and so the width
 of P(kappa_ext) grows.
+
+## Conclusions
+
+In this work we have investigated a simple halo model prescription
+for reconstructing all the mass along a line of sight
+to an intermediate redshift source. We have used the raytraced
+lensing convergence along lines of sight through the
+Millenium Simulation to test this approach, and to calibrate
+estimates of the total convergence along a line of sight to
+an observed distant galaxy made by summing the convergences
+due to each object in a photometric catalogue. Having
+found that the reconstruction process is effective given
+perfect knowledge of halo mass and redshift, we investigated
+the effects of reasonable uncertainties in the stellar mass
+and redshift of each halo, and propogated these uncertainties
+into a P(kappa_ext) for each line of sight. We draw
+the following conclusions:
+
+• Our model uses a truncated spherical NFW profile for
+each dark matter halo and neglects voids, but despite the
+model’s simplicity the reconstructed
+P(Sum kappa_halo) is a good tracer of kappa_ext. We found that with perfect knowledge of
+the halo mass and redshift (from the Millenium Simulation
+catalogs), the reconstruction gives an unbiased estimate of
+P(kappa_ext) for a single line of sight that is almost almost a factor
+of 2 less broad than the global P(kappa_ext).
+• For the most overdense lines of sight, the reconstruction
+produces a very broad PDF, but since the reconstruction
+can be performed before follow-up time is invested it will
+be possible to discard the most uncertain lines of sight and
+prevent the waste of follow-up time.
+• With complete spectroscopic redshift coverage and just
+an empirical stellar mass to halo mass relation, we find that
+the median of P(Sum kappa_halo) is a useful indicator for generating
+an estimate of P(·ext) from the ensemble of simulated
+lines of sight. The resulting PDF tends to be around
+10% broader than it would have been given perfect knowledge
+of both halo mass and redshift; given only photometric
+redshifts (which in turn give rise to much less certain stellar
+masss estimates) causes another ∼10% increase to the width
+of P(kappa_ext).
+
+
+• It is very rare for halos further than 2 arcminutes to
+make a significant contribution to kappa_ext. We also found that
+including halos whose host galaxy is less luminous than
+i = 24 does not significantly improve our reconstruction
+proceedure. A photometric survey to this depth of a 4×4
+arcminute patch around the lens would approach the limiting
+uncertainties of our simple reconstruction recipe, and
+yield a P(kappa_xt) that has, on average, a width of 0.0163 – 50%
+less broad than the global P(kappa_ext).
+
+
+• We find that the lines of sight with the sharpest P(kappa_ext)
+are typically under-dense. With a photometric reconstruction
+of all lens fields, and following up only the lenses with
+the most constraining P(kappa_ext), the width of the dominant
+statistical uncertainty in time-delay cosmography can be
+halved, whilst at the same time decreasing any potential
+for a systematic error due to lenses being biased in kappa_ext.
