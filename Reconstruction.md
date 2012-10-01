@@ -32,3 +32,6 @@ Active investigators: Tom, Phil supported by Stefan
 
 
 * **Shear, Long tails and B1608**  [Read more...](https://github.com/drphilmarshall/Pangloss/wiki/Shear,-B1608-and-long-tails.) _TC 2012-08-27_ 
+
+* **Paper: figures and conclusions** [are here](https://github.com/drphilmarshall/Pangloss/wiki/Paper-Figures-and-Conclusions.) _TC 2012-10-01_
+
