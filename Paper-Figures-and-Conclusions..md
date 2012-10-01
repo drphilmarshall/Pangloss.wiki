@@ -58,6 +58,7 @@ redshifts improve the reconstruction, but at signifcant
 observational cost.
 
 ![fig7](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pngfigs/widths2.png)
+
 **Figure 7.** Widths of P(·ext) after a photometric reconstruction
 of all halos within different fields. The different field sizes and
 depths are given in the legend. As the field becomes smaller or
