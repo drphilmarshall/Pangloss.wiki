@@ -127,3 +127,26 @@ the most constraining P(kappa_ext), the width of the dominant
 statistical uncertainty in time-delay cosmography can be
 halved, whilst at the same time decreasing any potential
 for a systematic error due to lenses being biased in kappa_ext.
+
+***
+
+## Correcting for Voids
+
+Whilst halos contribute a positive convergence to ·ext, voids
+contribute a negative convergence.When a raybundle passes
+through a region of space that is less dense than rho_cr(z) the
+rays are de-focused.Whilst the full raytraced solution takes
+into account the effect of voids, our reconstruction cannot
+– the halo catalogue does not include voids. In principle
+the absence of a halo could be taken to infer a void, but the
+under-density of such a void is hard to infer. Neglecting voids
+would lead to a heavily biased estimate of kappa_ext. We account
+for the voids statistically; we reconstruct the kappa_ext contribution
+of halos for an ensemble of calibration sightlines and
+form the joint distribution P(kappa_raytrace,
+P(Sum kappa_halo). The calibration
+can then be accounted for by marginalizing over all
+lines of sight with a similar P(Sum kappa_halo). We will refer to this
+calibration proceedure as the ”void correction”, although it
+also accounts for all of the physics that our simple spherical
+halo prescription neglects in a statistical manner.
