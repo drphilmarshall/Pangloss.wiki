@@ -36,4 +36,4 @@ Active investigators: Tom, Phil supported by Stefan
 * **Paper: figures and conclusions** [are here](https://github.com/drphilmarshall/Pangloss/wiki/Paper-Figures-and-Conclusions.) _TC 2012-10-01_
 
 
-* *Regarding Comments** [click here](https://github.com/drphilmarshall/Pangloss/wiki/Wed7thNov2012) _TC 2012-11-07_
+* **Regarding Comments** [click here](https://github.com/drphilmarshall/Pangloss/wiki/Wed7thNov2012) _TC 2012-11-07_
