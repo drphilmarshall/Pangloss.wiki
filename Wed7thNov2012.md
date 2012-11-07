@@ -3,18 +3,18 @@
 1. Goals
 
 2. Statistical framework
-- Calibration to kappah, why this fails (Figure 9)
-- Calibration via kappah_median, how this relates to Zach's work
-- Updated Figures following today's visit: these now match the text, see below.
+Calibration to kappah, why this fails (Figure 9)
+Calibration via kappah_median, how this relates to Zach's work
+Updated Figures following today's visit: these now match the text, see below.
 
 3. Investigation of selection bias
-- As an example of a source of systematic error
-- Need to present carefully (Tommaso, Sherry) - getting balance right between investigating the current (and next gen) situation, and exploring what needs to be done for surveys beyond that. 
+As an example of a source of systematic error
+Need to present carefully (Tommaso, Sherry) - getting balance right between investigating the current (and next gen) situation, and exploring what needs to be done for surveys beyond that. 
 
 4. Weak lensing limit
-- Required by sims we have, mag equations valid (but could be better motivated, Sherry)
-- Means we are limited to estimating kappa for line of sight, not local environment - needs spelling out
-- Relevance to Suyu et al, Green et al: also using weak lensing kappa from sims, but N45 that includes local environment.
+Required by sims we have, mag equations valid (but could be better motivated, Sherry)
+Means we are limited to estimating kappa for line of sight, not local environment - needs spelling out
+Relevance to Suyu et al, Green et al: also using weak lensing kappa from sims, but N45 that includes local environment.
 
 5. Conclusions about spectroscopic data? 
 
