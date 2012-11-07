@@ -3,9 +3,9 @@ Talking points:
 1. Goals
 
 2. Statistical framework
-* Calibration to kappah, why this fails (Figure 9)
-* Calibration via kappah_median, how this relates to Zach's work
-* Updated Figures following today's visit: these now match the text, see below.
+* * Calibration to kappah, why this fails (Figure 9)
+* * Calibration via kappah_median, how this relates to Zach's work
+* * Updated Figures following today's visit: these now match the text, see below.
 
 3. Investigation of selection bias
 * As an example of a source of systematic error
@@ -16,8 +16,7 @@ Talking points:
 * Means we are limited to estimating kappa for line of sight, not local environment - needs spelling out
 * Relevance to Suyu et al, Green et al: also using weak lensing kappa from sims, but N45 that includes local environment.
 
-5. Conclusions about spectroscopic data
-* 
+5. Conclusions about spectroscopic data? 
 
 ***
 
