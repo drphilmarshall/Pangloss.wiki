@@ -1,3 +1,5 @@
+_Wednesday 7th November, 2012_
+
 # Talking points:
 
 1. Goals
