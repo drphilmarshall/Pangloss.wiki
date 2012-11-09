@@ -53,16 +53,15 @@ of subsample, what systematic errors might creep in?
 
 # Statistical Framework
 
-Calibrating via Pr(kappah|data), failing with photoz, why?
+Calibrating via Pr(kappah|data) from calibration lines of sight in simulations. Fails when we only have  photoz, due to high mass tail. 
 
-Median kappah method now fixed, to match text. Precision, accuracy shown below.
-Downside is stronger tie to sims (in that many calibration reconstructions are required).
+Instead, use median kappah as indicator, and look up Pr(kappa|kappah-median). This is now fixed, to match text. Precision, accuracy shown below.
+Downside is that this method is more strongly tied to sims (in that many calibration reconstructions are required).
 
-Median kappah is equivalent quantity to weighted N45.
+Median kappah is equivalent quantity to weighted N45 - as in Suyu et al 2010, 2012, Greene et al 2012.
 
 ![fig6](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pngfigs/WidthNEW.png)
 
 ![fig6](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pngfigs/biasplotsNEW.png)
 
-
-
+![fig1](http://www.slac.stanford.edu/~pjm/LSST/DESC/viewofalightcone.png)
