@@ -8,7 +8,9 @@ Fig 1. Reconstructions of (top) kappa_add and (middle) kappa_keeton compared wit
 
 Fig 2. As figure one but shown for 1000 lines of sight that have between 38 and 45 (inclusive) galaxies within 45 arcseconds that have [i+z]/2 magnitudes between 18.5 and 24.5. This roughly corresponds to <N_45>*[1.0+/-0.1].
 
-***
+
+
+[***
 
 **Bias in reconstructed kappa_add - raytraced kappa_hilbert.**
 
@@ -30,5 +32,6 @@ Blue shows fixed redshift, and stellar mass uncertainties given by a (log-gaussi
 
 ![bias as a function of kappa_rec](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/BBB.png)
 
-Fig 5. A comparison of the reconstruction error with a SPEC-z (red points) versus the intrinsic error (black bars).
+Fig 5. A comparison of the reconstruction error with a SPEC-z (red points) versus the intrinsic error (black bars).]
+
 
