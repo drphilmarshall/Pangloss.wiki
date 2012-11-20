@@ -10,7 +10,7 @@ Fig 2. As figure one but shown for 1000 lines of sight that have between 38 and 
 
 
 
-[***
+``[***
 
 **Bias in reconstructed kappa_add - raytraced kappa_hilbert.**
 
@@ -32,6 +32,6 @@ Blue shows fixed redshift, and stellar mass uncertainties given by a (log-gaussi
 
 ![bias as a function of kappa_rec](http://www.ast.cam.ac.uk/~tcollett/Pangloss/pdfs/BBB.png)
 
-Fig 5. A comparison of the reconstruction error with a SPEC-z (red points) versus the intrinsic error (black bars).]
+Fig 5. A comparison of the reconstruction error with a SPEC-z (red points) versus the intrinsic error (black bars).]``
 
 
