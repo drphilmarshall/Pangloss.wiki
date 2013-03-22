@@ -1,15 +1,16 @@
-Survey.params: --------
+# Configuration 
 
-Define your survey in survey.params so the code knows what you want it
-to do.
+Define your experiment in a file called <experiment>.config so the code knows what you want it
+to do. A commented example is given **[here](https://github.com/drphilmarshall/Pangloss/blob/master/pangloss/example_catalog.txt)**. 
+
+# Classes
 
 
-Classes
--------
+## [Lightcone](https://github.com/drphilmarshall/Pangloss/blob/master/pangloss/lightcone.py)
 
-The primary "lightcone" class can be used for drilling out lines of
-sight from the Millenium catalogues of Hilbert et al, and returns
-estimates of convergence given various assumptions.
+The primary "lightcone" class defines a volume of space, containing galaxies and their properties. A lightcone is instantiated from an input catalog, and returns (among other things) estimates of lensing convergence given various assumptions.
+
+
 
 The "kappamap" class allows Hilbert's convergence maps, obtained by
 full-on ray-tracing, to be loaded and queried by position - this
@@ -21,8 +22,7 @@ comoving distances. Written by Matt Auger.
 The "grid" class creates a framework of redshift slices upon which
 useful quantities are pre-calculated/
 
-Function libraries
-------------------
+# Function libraries
 
 The other files in pangloss contain useful functions.
 
@@ -48,26 +48,8 @@ calibration lines of sight with known kappa and mu and then generates a
 joint distribution P(kappa_ext, mu_ext, kappa_halos, mu_halos)
 
 
-lightcone: ----------
 
-The user can either enter a position around which to draw a light cone,
-or can let Pangloss choose a lens, given redshift and stellar mass
-selections (currently hard coded, but can easily be changed), minor
-alterations could allow other lens selection proceedures. Feel free to
-add these, preferably as a function rather than hard coded.
-
-Once a lens and lightcone has been selected the code calculates
-kappa_ext and gamma_ext for each halo in the catalogue. These are then
-weighted to create a kappa_keeton for each halo(see Keeton 2003,
-http://iopscience.iop.org/0004-637X/584/2/664/pdf/56371.web.pdf), which
-can be summed to give a kappa_keeton_total. Kappa_keeton is an
-approximation, but may well be good enough for our purposes.
-
-Our code currently only assumes NFW halos, and ignores starlight
-information.
-
-
-kappamap: ---------
+kappamap
 
 Stefan's convergence maps can be read in and interpolated to a
 particular sky position. The map data are available as raw binary, but
