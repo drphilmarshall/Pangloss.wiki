@@ -8,8 +8,7 @@ Pangloss is scientific code still under development. If you do want to see what 
 
 ["Reconstructing Every Galaxy - Is It Worth It, for Lens Cosmography?"](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction)
 _Collett et al_
-
-This grew in to our first paper, _"Reconstructing the lensing mass in the universe from photometric catalogue data"_, Collett et al (2013). 
+This project grew in to our first paper, _"Reconstructing the lensing mass in the universe from photometric catalogue data"_, Collett et al (2013). 
 
 ## Planned projects
 
