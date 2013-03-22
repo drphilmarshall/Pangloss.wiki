@@ -1,8 +1,8 @@
 Pangloss is a python module of useful classes and functions, and a set of scripts that make use of them. The example we give is to produce samples drawn from Pr(kappa|D), as described in Collett et al (2013), and is run with:
 
-> Drill.py example.config
-> Reconstruct.py example.config
-> Calibrate.py example.config
+   Drill.py example.config
+   Reconstruct.py example.config
+   Calibrate.py example.config
 
 Here we introduce each of these scripts, and the various objects they work with.
 
