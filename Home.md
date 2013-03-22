@@ -30,4 +30,4 @@ This is a big problem to take on... but would be a great one to solve!
 
 ## Notes on the code
 
-The documentation of the code is in-place, but hopefully [this page](https://github.com/drphilmarshall/Pangloss/wiki/Code-description.md) will help you navigate it.
+The documentation of the code is in-place, but hopefully **[this page](https://github.com/drphilmarshall/Pangloss/wiki/Code-description)** will help you navigate it.
