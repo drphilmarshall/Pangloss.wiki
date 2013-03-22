@@ -15,12 +15,15 @@ This project grew in to our first paper, _"Reconstructing the lensing mass in th
 
 "Application to the COSMOGRAIL Lens Sample"
 _Marshall, Suyu, et al_
+
 We'll need some way of estimating the systematics introduced by the calibration step...
 
 "Including Groups and Clusters - Can we avoid the calibration step?"
 _Marshall and anyone else_
+
 Should be a straightforward extension to include a suitable group catalog. It is to be seen how good such catalogs are though.
 
 "Inferring Dark Mass Hierarchically, from Weak Lensing Data"
 _Vanderplas? Hogg? Marshall, Brewer? etc_
+
 This is a big problem to take on...
