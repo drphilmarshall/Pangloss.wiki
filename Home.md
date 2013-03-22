@@ -1,17 +1,17 @@
-## Welcome to the Pangloss Wiki!
+# Welcome to the Pangloss Wiki!
 
 The goal of the Pangloss project is to understand, model and account for the mass structure along the line of sight to various interesting objects in the Universe, whose apparent position, brightness and shape are all affected by the combined gravitational lensing effect of all that mass between them and us. In particular, we want to make accurate measurements of _distances_ (cosmography) and _high redshift luminosity functions_, both of which count line of sight structure as one of their most serious systematic errors.
 
 Pangloss is scientific code still under development. If you do want to see what we are doing, and play around with the code, you should contact Phil (drphilmarshall@gmail.com) to to let us know you are here, and then see the [README](https://github.com/drphilmarshall/Pangloss/blob/master/README.md) for more advice.
 
-### Completed projects
+## Completed projects
 
-**["Reconstructing Every Galaxy - Is It Worth It, for Lens Cosmography?"]**(https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction)
+**["Reconstructing Every Galaxy - Is It Worth It, for Lens Cosmography?"](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction)**
 _Collett et al_
 
 This project grew in to our first paper, _"Reconstructing the lensing mass in the universe from photometric catalogue data"_, Collett et al (2013). 
 
-### Planned projects
+## Planned projects
 
 **"Application to the COSMOGRAIL Lens Sample"**
 _Marshall, Suyu, et al_
