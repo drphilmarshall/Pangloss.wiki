@@ -1,7 +1,3 @@
-## Configuration 
-
-Define your experiment in a file called <experiment>.config so the code knows what you want it
-to do. A commented example is given **[here](https://github.com/drphilmarshall/Pangloss/blob/master/pangloss/example_catalog.txt)**. 
 
 ## Scripts
 
@@ -17,6 +13,12 @@ Read in a lightcone catalog (or set of catalogs), and assign dark matter mass to
 
 kappah is (at the moment) a fairly crude approximation to the "true" convergence kappa - but we have shown that one can recover a better approximation by considering Pr(kappah,kappa|C), where C is large set of lightcone catalogs drawn from a cosmological simulation. The resulting PDF Pr(kappah|D,C) contains the assumption that this simulation is an accurate representation of our real Universe - but
 we're working towards relaxing this.
+
+## Configuration 
+
+Define your experiment in a file called <experiment>.config so the code knows what you want it
+to do - all the above scripts take this configuration file as their only argument. A commented example is given **[here](https://github.com/drphilmarshall/Pangloss/blob/master/pangloss/example_catalog.txt)**. 
+
 
 ## Classes
 
