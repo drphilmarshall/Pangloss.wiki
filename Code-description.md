@@ -38,6 +38,14 @@ For calculating cosmologically useful quantities, such as distances of various k
 
 Creates a scaffolding of redshift slices, in which useful quantities are pre-calculated. Lightcone objects are then "snapped" to this grid to speed up the lensing calculations.
 
+### [PDF](https://github.com/drphilmarshall/Pangloss/blob/master/pangloss/pdf.py)
+
+A place to store probability density functions - including samples drawn from them.
+
+### [SHMR](https://github.com/drphilmarshall/Pangloss/blob/master/pangloss/shmr.py)
+
+The stellar mass to halo mass relation. The one from Behroozi et al requires a numerical look-up table - the SHMR class provides a place to store this.
+
 ## Function libraries
 
 The other files in pangloss contain useful functions.
