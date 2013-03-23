@@ -4,6 +4,10 @@ The goal of the Pangloss project is to understand, model and account for the mas
 
 Pangloss is scientific code still under development. If you do want to see what we are doing, and play around with the code, you should contact Phil (drphilmarshall@gmail.com) to to let us know you are here, and then see the [README](https://github.com/drphilmarshall/Pangloss/blob/master/README.md) for more advice.
 
+## Code description
+
+The documentation of the code is in-place, but hopefully **[this page](https://github.com/drphilmarshall/Pangloss/wiki/Code-description)** will help you navigate it.
+
 ## Completed projects
 
 **["Reconstructing Every Galaxy - Is It Worth It, for Lens Cosmography?"](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction)**
@@ -14,20 +18,16 @@ This project grew in to our first paper, _"Reconstructing the lensing mass in th
 ## Planned projects
 
 **"Application to the COSMOGRAIL Lens Sample"**
-_Marshall, Suyu, et al_
+_Marshall, Collett, Suyu, et al_
 
 We'll need some way of estimating the systematics introduced by the calibration step...
 
 **"Including Groups and Clusters - Can we avoid the calibration step?"**
 _Marshall and anyone else_
 
-Should be a straightforward extension to include a suitable group catalog. It is to be seen how good such catalogs are though.
+Should be a straightforward extension to include a suitable group catalog. It is to be seen how good such catalogs are though. Can we include voids? Work with the simulations in 3D?
 
 **"Inferring Dark Mass Hierarchically, from Weak Lensing Data"**
 _Vanderplas? Hogg? Marshall, Brewer? etc_
 
-This is a big problem to take on... but would be a great one to solve!
-
-## Notes on the code
-
-The documentation of the code is in-place, but hopefully **[this page](https://github.com/drphilmarshall/Pangloss/wiki/Code-description)** will help you navigate it.
+This is a big problem to take on... but would be a great one to solve! Starting with a simplified toy example will be essential: its the huge dimensionality inference that's the issue.
