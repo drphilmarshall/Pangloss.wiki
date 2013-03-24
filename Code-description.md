@@ -59,14 +59,17 @@ The stellar mass to halo mass relation. The one from Behroozi et al requires a n
 
 ## Function libraries
 
-The other files in pangloss contain useful functions.
+The other files in the pangloss module contain useful functions:
 
-LensingProfiles.py contains functions needed to calculate the
-convergence and shear caused by various halo profiles.
+### [lensing](https://github.com/drphilmarshall/Pangloss/blob/master/pangloss/lensing.py)
 
-Relations.py contains the neto and maccio halo mass to concentration
-relation and the behroozi stellar mass to halo mass relation. 
+Calculating the convergence and shear caused by halos with various density profiles.
 
-LensingFunc.py contains functions to calculate the lensing scale factor,
-beta, and critical density, sigma_crit. # I think this is obsolete and
-never used. TC
+### [scalingrelations](https://github.com/drphilmarshall/Pangloss/blob/master/pangloss/scalingrelations.py) 
+
+Implementations of the Neto et al and Maccio et al halo concentration-mass
+relation, and the Behroozi et al and Moster et al stellar mass to halo mass relations. 
+
+### [io](https://github.com/drphilmarshall/Pangloss/blob/master/pangloss/io.py)
+
+Some simple functions to streamline the pangloss file input/output.
