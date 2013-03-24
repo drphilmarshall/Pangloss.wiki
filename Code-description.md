@@ -28,7 +28,6 @@ we're working towards relaxing this.
 Define your experiment in a file called <experiment>.config so the code knows what you want it
 to do - all the above scripts take this configuration file as their only argument. A commented example is given **[here](https://github.com/drphilmarshall/Pangloss/blob/master/pangloss/example_catalog.txt)**. 
 
-
 ## Classes
 
 ### [Lightcone](https://github.com/drphilmarshall/Pangloss/blob/master/pangloss/lightcone.py)
@@ -40,6 +39,10 @@ The primary "lightcone" class defines a volume of space, containing galaxies and
 The "kappamap" class allows convergence maps, like those obtained by Hilbert et al from
 full-on ray-tracing through the Millennium Simulation, to be loaded and queried by position - this
 provides "truth" at each sky position for calibration purposes.
+
+### [Configuration](https://github.com/drphilmarshall/Pangloss/blob/master/pangloss/config.py)
+
+Metadata structure, to interpret and store the contents of a configuration file.
 
 ### [Distances](https://github.com/drphilmarshall/Pangloss/blob/master/pangloss/distances.py)
 
