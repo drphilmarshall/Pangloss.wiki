@@ -13,7 +13,7 @@ The documentation of the code is in-place, but hopefully **[this page](https://g
 **["Reconstructing Every Galaxy - Is It Worth It, for Lens Cosmography?"](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction)**
 _Collett et al_
 
-This project grew in to our first paper, _"Reconstructing the lensing mass in the universe from photometric catalogue data"_, Collett et al (2013). 
+This project grew in to our first paper, _"Reconstructing the lensing mass in the universe from photometric catalogue data"_, [Collett et al (2013).](http://arxiv.org/abs/1303.6564) 
 
 ## Planned projects
 
