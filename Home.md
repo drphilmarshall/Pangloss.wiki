@@ -31,3 +31,11 @@ Should be a straightforward extension to include a suitable group catalog. It is
 _Vanderplas? Hogg? Marshall, Brewer? etc_
 
 This is a big problem to take on... but would be a great one to solve! Starting with a simplified toy example will be essential: its the huge dimensionality inference that's the issue.
+
+## Upgrade to-do list
+
+* **Improve ray-tracing scheme** beyond the current simple summation of lens planes. Keeton et al weights? Blandford propagation matrices? These will need testing, with suitable simulations...
+* **Keep track of shear as well as convergence:** this is something the lens model can help constrain, after all. Shear calculation is already included - it's just not yet used in the calibration step (since everything goes through kappah_median).
+* **Include groups and clusters:** optical cluster finders exist, and the latest ones even attempt a probabilistic assessment of cluster membership. The outputs from these codes will fit very nicely into our probabilistic framework.
+* **Move to 3D modeling of the smooth component:**  We tried to make this work, but couldn't quite. It deserves a bit mores tudy... 
+* **Include voids, filaments and sub-galactic halos.** This is probably three upgrades - but since we don't know which is most important yet, it seems sensible to keep these together... 
