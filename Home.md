@@ -18,7 +18,7 @@ This project grew in to our first paper, _"Reconstructing the lensing mass in th
 ## Planned projects
 
 **"Application to the COSMOGRAIL Lens Sample"**
-_Marshall, Collett, Suyu, et al_
+_Marshall, Collett, Suyu, et al (H0LiCoW)_
 
 We'll need some way of estimating the systematics introduced by the calibration step...
 
@@ -28,7 +28,7 @@ _Marshall and anyone else_
 Should be a straightforward extension to include a suitable group catalog. It is to be seen how good such catalogs are though. Can we include voids? Work with the simulations in 3D?
 
 **"Inferring Dark Mass Hierarchically, from Weak Lensing Data"**
-_Vanderplas? Hogg? Marshall, Brewer? etc_
+_Marshall, Vanderplas? Hogg? Brewer? and anyone else_
 
 This is a big problem to take on... but would be a great one to solve! Starting with a simplified toy example will be essential: its the huge dimensionality inference that's the issue.
 
