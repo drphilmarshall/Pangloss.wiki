@@ -15,6 +15,10 @@ Collett, Marshall et al. This project grew in to our first paper, _"Reconstructi
 
 * **["Inferring the Mass Map of the Observable Universe from 10 Billion Galaxies"](https://github.com/drphilmarshall/Pangloss/wiki/Inferring-the-Mass-Map-of-the-Observable-Universe-from-10-Billion-Galaxies)** Marshall, Wechsler, Becker, Skillman, Collett et al, in progress. This is a big one: calibrating to weak lensing data, rather than simulations. One issue is the huge dimensionality integral involved when inferring the hyperparameters of the halo-based model; another is the need to include group and cluster mass distributions. This was the subject of a 2014 Stanford Data Science Initiative proposal, PI'd by Wechsler - dive in to read what we wrote.
 
+* **"Calculating Weak Magnification PDFs for Survey Fields from Simulation Data"**
+Mason, Collett et al. Calculating magnification pdfs from Millennium Simulation data - for sources at z~8! Then matching to survey data fields (in this case [BoRG](http://borg.physics.ucsb.edu)) via overdensity. Used in _"Correcting the z~8 Galaxy Luminosity Function for Gravitational Lensing Magnification Bias"_, [Mason et al (2015).](http://arxiv.org/abs/1502.03795) 
+
+
 ## Plans
 
 * **"Application to the COSMOGRAIL Lens Sample"**, Collett, Marshall, Suyu, et al (H0LiCoW). We'll need some way of estimating the systematics introduced by the calibration step...
