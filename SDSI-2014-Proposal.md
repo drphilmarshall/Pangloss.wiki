@@ -1,4 +1,4 @@
-_Below is the text of our proposal to the Stanford Data Science Initiative, 2014._
+_Below is the text of our proposal to the Stanford Data Science Initiative, 2014. This page is linked from the [project wiki page](https://github.com/drphilmarshall/Pangloss/wiki/Inferring-the-Mass-Map-of-the-Observable-Universe-from-10-Billion-Galaxies)_
 
 ### Inferring the Mass Map of the Observable Universe from 10 Billion Galaxies
 
