@@ -2,7 +2,7 @@ Short summary goes here.
 
 ## SDSI 2014 Proposal
 
-This project was proposed to, and subsequently funded by, the Stanford Data Science Initiative as a small student project. You can read the proposal text [here](). The Stanford team consists of Risa Wechsler (PI), Phil Marshall, Matt Becker and Sam Skillman.
+This project was proposed to, and subsequently funded by, the Stanford Data Science Initiative as a small student project. You can read the proposal text [here](https://github.com/drphilmarshall/Pangloss/wiki/SDSI-2014-Proposal). The Stanford team consists of Risa Wechsler (PI), Phil Marshall, Matt Becker and Sam Skillman.
 
 ## Work in progress, Plans
 
