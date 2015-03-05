@@ -1,12 +1,12 @@
 ## Welcome to the Pangloss Wiki!
 
-The goal of the Pangloss project is to understand, model and account for the mass structure along the line of sight to various interesting objects in the Universe, whose apparent position, brightness and shape are all affected by the combined gravitational lensing effect of all that mass between them and us. In particular, we want to make accurate measurements of _distances_ (cosmography) and _high redshift luminosity functions_, both of which count line of sight structure as one of their most serious systematic errors.
+The goal of the Pangloss project is to understand, model and account for the mass structure in the Universe. The original motivation was to be able to account for objects along the line of sight to various interesting targets, whose apparent position, brightness and shape are all affected by the combined gravitational lensing effect of all that mass between them and us. In particular, we want to make accurate measurements of _distances_ (cosmography), _high redshift luminosity functions_, and cluster masses, all of which count line of sight structure as one of their most serious systematic errors. More generally, we are interested in making maps for their own sake: the connection between galaxies and their dark matter halos is of fundamental importance for understanding galaxy formation and evolution.
 
-Pangloss is scientific code still under development. If you do want to see what we are doing, and play around with the code, you should contact [Phil](mailto:drphilmarshall@gmail.com) to to let us know you are here, and then see the [README](https://github.com/drphilmarshall/Pangloss/blob/master/README.md) for more advice.
+Pangloss is scientific code, still under development, for holistically modeling mass in the Universe on galaxy and cluster scales. This wiki tries to show what we are doing with it; if you want to play around with the code yourself, you should contact [Phil](mailto:drphilmarshall@gmail.com) to let us know you are here, and then see the [README](https://github.com/drphilmarshall/Pangloss/blob/master/README.md) for more advice.
 
 ## Code description
 
-The documentation of the code is in-place, but hopefully **[this page](https://github.com/drphilmarshall/Pangloss/wiki/Code-description)** will help you navigate it.
+The code is documented in-place, but hopefully **[this page](https://github.com/drphilmarshall/Pangloss/wiki/Code-description)** will help you navigate it.
 
 ## Projects
 
@@ -15,8 +15,8 @@ _Collett, Marshall et al_
 
 This project grew in to our first paper, _"Reconstructing the lensing mass in the universe from photometric catalogue data"_, [Collett et al (2013).](http://arxiv.org/abs/1303.6564) 
 
-**"Inferring the Mass Map of the Observable Universe from 10 Billion Galaxies"**
-_Marshall, Wechsler, Becker, Collett et al_
+**["Inferring the Mass Map of the Observable Universe from 10 Billion Galaxies"](https://github.com/drphilmarshall/Pangloss/wiki/Inferring-the-Mass-Map-of-the-Observable-Universe-from-10-Billion-Galaxies)**
+_Marshall, Wechsler, Becker, Skillman, Collett et al_
 
 This is the big one: calibrating to weak lensing data, rather than simulations. One issue is the huge dimensionality integral involved when inferring the hyperparameters of the halo-based model; another is the need to include group and cluster mass distributions. This was the subject of a 2014 Stanford Data Science Initiative proposal, PI'd by Wechsler - dive in to read what we wrote.
 
