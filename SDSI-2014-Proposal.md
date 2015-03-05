@@ -2,8 +2,9 @@ _Below is the text of our proposal to the Stanford Data Science Initiative, 2014
 
 ### Inferring the Mass Map of the Observable Universe from 10 Billion Galaxies
 
-Stanford Data Science Initiative 2014 
-PI Risa Wechsler with Dr. Phil Marshall, Dr. Matthew R. Becker, and Dr. Sam Skillman
+Stanford Data Science Initiative 2014
+
+PI Risa Wechsler with Phil Marshall, Matthew R. Becker, and Sam Skillman (KIPAC)
 
 #### Motivation
 
