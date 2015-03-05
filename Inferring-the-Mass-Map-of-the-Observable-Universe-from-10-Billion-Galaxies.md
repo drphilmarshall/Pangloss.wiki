@@ -12,10 +12,17 @@ This project was proposed to, and subsequently funded by, the Stanford Data Scie
 * **Giant Inference Options:** We have two inference methodologies in mind: importance sampling (as in the MBI weak lensing analysis, Schneider, Marshall et al 2014), and approximate Bayesian computation (which may lend itself well to this problem). Some thinking and derivation is needed here.
 * **Including Groups and Clusters:** Perhaps starting from the output of an optical group and cluster finder, such as redMaPPer (Rozo, Rykoff et al) to improve the assignment of dark mass to the most massive collapsed objects.
 
-The following are some ideas for possible inference projects:
+The following are some ideas for possible inference sub-projects:
 
-* **The Galaxy M*-Mhalo Relation**
-* **The Cluster Richness-Mhalo Relation**
-* **The Halo Mass Function**
+* The Galaxy M*-Mhalo Relation
+* The Cluster Richness-Mhalo Relation
+* The Halo Mass Function
+* Strong Lens line of sight contamination
+* Cluster mass line of sight contamination
 
+Datasets we should be thinking about working on:
+
+* The Millennium Simulation - ray-tracing by Stefan Hilbert
+* The Dark Sky Simulations - ray-tracing by Matt Becker
+* The CFHTLenS weak lensing catalog, and the CFHTLS photo-z (and M*?) catalogs.
 
