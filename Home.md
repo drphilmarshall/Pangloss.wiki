@@ -10,27 +10,16 @@ The code is documented in-place, but hopefully **[this page](https://github.com/
 
 ## Projects
 
-**["Reconstructing Every Galaxy - Is It Worth It, for Lens Cosmography?"](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction)**
-_Collett, Marshall et al_
+* **["Reconstructing Every Galaxy - Is It Worth It, for Lens Cosmography?"](https://github.com/drphilmarshall/Pangloss/wiki/Reconstruction)**
+Collett, Marshall et al. This project grew in to our first paper, _"Reconstructing the lensing mass in the universe from photometric catalogue data"_, [Collett et al (2013).](http://arxiv.org/abs/1303.6564) 
 
-This project grew in to our first paper, _"Reconstructing the lensing mass in the universe from photometric catalogue data"_, [Collett et al (2013).](http://arxiv.org/abs/1303.6564) 
-
-**["Inferring the Mass Map of the Observable Universe from 10 Billion Galaxies"](https://github.com/drphilmarshall/Pangloss/wiki/Inferring-the-Mass-Map-of-the-Observable-Universe-from-10-Billion-Galaxies)**
-_Marshall, Wechsler, Becker, Skillman, Collett et al_
-
-This is the big one: calibrating to weak lensing data, rather than simulations. One issue is the huge dimensionality integral involved when inferring the hyperparameters of the halo-based model; another is the need to include group and cluster mass distributions. This was the subject of a 2014 Stanford Data Science Initiative proposal, PI'd by Wechsler - dive in to read what we wrote.
+* **["Inferring the Mass Map of the Observable Universe from 10 Billion Galaxies"](https://github.com/drphilmarshall/Pangloss/wiki/Inferring-the-Mass-Map-of-the-Observable-Universe-from-10-Billion-Galaxies)** Marshall, Wechsler, Becker, Skillman, Collett et al, in progress. This is a big one: calibrating to weak lensing data, rather than simulations. One issue is the huge dimensionality integral involved when inferring the hyperparameters of the halo-based model; another is the need to include group and cluster mass distributions. This was the subject of a 2014 Stanford Data Science Initiative proposal, PI'd by Wechsler - dive in to read what we wrote.
 
 ## Plans
 
-**"Application to the COSMOGRAIL Lens Sample"**
-_Collett, Marshall, Suyu, et al (H0LiCoW)_
+* **"Application to the COSMOGRAIL Lens Sample"**, Collett, Marshall, Suyu, et al (H0LiCoW). We'll need some way of estimating the systematics introduced by the calibration step...
 
-We'll need some way of estimating the systematics introduced by the calibration step...
-
-**"Including Groups and Clusters - Can we avoid the calibration step?"**
-_Marshall and anyone else_
-
-Should be a straightforward extension to include a suitable group catalog. It is to be seen how good such catalogs are though. Can we include voids? Work with the simulations in 3D? This project *might* get absorbed into the giant hierarchical inference one listed above.
+* **"Including Groups and Clusters - Can we avoid the calibration step?"** Marshall and anyone else. Should be a straightforward extension to include a suitable group catalog. It is to be seen how good such catalogs are though. Can we include voids? Work with the simulations in 3D? This project *might* get absorbed into the giant hierarchical inference one listed above.
 
 
 ## Upgrade to-do list
