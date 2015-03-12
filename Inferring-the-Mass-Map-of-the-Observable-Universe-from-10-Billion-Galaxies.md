@@ -11,7 +11,7 @@ This project was proposed to, and subsequently funded by, the Stanford Data Scie
 * **Mock Weak Lensing Catalogs:** We have Stefan's ray-traced shear and convergence maps for the Millenium Simulation: let's start by sampling these at galaxy positions with suitable density, and make mock catalogs of lensed ellipticity measurements. These will be the inputs to our mass model inferences.
 * **Pangloss Shear Prediction:** [Our simple mass model currently predicts convergence](http://arxiv.org/abs/1303.6564), but now we need it to predict the reduced shear. Let's do this upgrade, still in the weak lensing regime, and see how well we can predict the observed shapes.
 * **Speed-ups:** We need to figure out the rate-limiting step and speed it up. Tom's guess is that it's the calculation of the shear, and proposes looking into speeding this up by separating out the mass prefactor, truncating halos as close in as we dare, and tabulating the functions needed for the shear and convergence in clever ways. 
-* **Including Groups and Clusters:** Perhaps starting from the output of an optical group and cluster finder, such as redMaPPer (Rozo, Rykoff et al) to improve the assignment of dark mass to the most massive collapsed objects.
+* **Including Groups and Clusters:** Perhaps starting from the output of an optical group and cluster finder, such as redMaPPer (Rozo, Rykoff et al) to improve the assignment of dark mass to the most massive collapsed objects. Repeating the simple tests of assuming known halo mass, known stellar mass, known richness etc will be important here.
 
 The following are some ideas for possible inference sub-projects:
 
