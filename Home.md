@@ -29,12 +29,13 @@ Mason, Collett et al. Calculating magnification pdfs from Millennium Simulation 
 ## Upgrade to-do list
 
 * **Improve ray-tracing scheme** beyond the current simple summation of lens planes. Keeton et al weights? Blandford propagation matrices? These will need testing, with suitable simulations...
-* **Keep track of shear as well as convergence:** this is something the lens model can help constrain, after all. Shear calculation is already included - it's just not yet used in the calibration step (since everything goes through kappah_median). Extending the code to compute predicted reduced shears at every weakly-lensed galaxy position should be straightforward re-application of the Pangloss classes.
+* **Keep track of shear as well as convergence:** this is something the lens model can help constrain, after all. Shear calculation is already included - it's just not yet used in the calibration step (since everything goes through kappah_median). 
+* **Fit to weak lensing data:** thus freeing ourselves from the simulations (except via the hyper-priors, a safer place to make assumptions). Shear is already calculated (see above) - we just need to do so at every weakly lensed image position! Extending the code to compute predicted reduced shears at every weakly-lensed galaxy position should be straightforward re-application of the Pangloss classes.
 * **Speed up the shear calculation** The rate-limiting step for the WL analysis _might_ be the calculation of the shear at the lensed image positions: can this be sped up with look-up tables, and by separating out the mass parameters? It's not clear that the WL log likelihood weighting will be as time-consuming as computing the predicted shears that go into it, but a simple feasibility calculation will clear that up.
 * **Include groups and clusters:** optical cluster finders exist, and the latest ones even attempt a probabilistic assessment of cluster membership. The outputs from these codes will fit very nicely into our probabilistic framework. H0LiCOW may not be able to wait for WL calibration, but better treatment of groups and clusters may already help, s.t. Pangloss could be applied to that dataset (in the SL correction).
-* **Move to 3D modeling of the smooth component:**  We tried to make this work, but couldn't quite. It deserves a bit mores tudy... 
+* **Move to 3D modeling of the smooth component:**  We tried to make this work, but couldn't quite. It deserves a bit more study... The issue is that we have to get the total mass budget of the universe right, while using the correct OmegaMatter for the distance to each galaxy. 
 * **Include voids, filaments and sub-galactic halos.** This is probably three upgrades - but since we don't know which is most important yet, it seems sensible to keep these together...
-* **Fit to weak lensing data:** thus freeing ourselves from the simulations (except via the hyper-priors, a safer place to make assumptions). Shear is already calculated - we just need to do so at every weakly lensed image position!
+
 
 
 
