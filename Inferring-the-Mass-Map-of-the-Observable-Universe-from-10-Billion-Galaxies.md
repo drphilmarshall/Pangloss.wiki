@@ -7,9 +7,9 @@ This project was proposed to, and subsequently funded by, the Stanford Data Scie
 
 ## Work in progress, Plans
 
+* **Giant Inference Options:** We have two inference methodologies in mind: importance sampling (as in the MBI weak lensing analysis, [Schneider et al 2014](http://arxiv.org/abs/1411.2608)), and [Approximate Bayesian Computation](https://github.com/drphilmarshall/ABC/issues/2) (which _may_ lend itself well to this problem). Some thinking and derivation is needed here: Tom, Matt and Phil are [working on this](https://github.com/drphilmarshall/Pangloss/issues/23), this spring.
 * **Mock Weak Lensing Catalogs:** We have Stefan's ray-traced shear and convergence maps for the Millenium Simulation: let's start by sampling these at galaxy positions with suitable density, and make mock catalogs of lensed ellipticity measurements. These will be the inputs to our mass model inferences.
 * **Pangloss Shear Prediction:** [Our simple mass model currently predicts convergence](http://arxiv.org/abs/1303.6564), but now we need it to predict the reduced shear. Let's do this upgrade, still in the weak lensing regime, and see how well we can predict the observed shapes.
-* **Giant Inference Options:** We have two inference methodologies in mind: importance sampling (as in the MBI weak lensing analysis, [Schneider et al 2014](http://arxiv.org/abs/1411.2608)), and [Approximate Bayesian Computation](https://github.com/drphilmarshall/ABC/issues/2) (which _may_ lend itself well to this problem). Some thinking and derivation is needed here.
 * **Including Groups and Clusters:** Perhaps starting from the output of an optical group and cluster finder, such as redMaPPer (Rozo, Rykoff et al) to improve the assignment of dark mass to the most massive collapsed objects.
 
 The following are some ideas for possible inference sub-projects:
