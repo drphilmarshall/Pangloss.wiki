@@ -5,7 +5,11 @@ Mapping the Universe is an activity of fundamental interest, linking as it does 
 
 This project was proposed to, and subsequently funded by, the Stanford Data Science Initiative as a small student project. You can read the proposal text [here](https://github.com/drphilmarshall/Pangloss/wiki/SDSI-2014-Proposal). The proposal team consists of Risa Wechsler (PI), Phil Marshall, Matt Becker and Sam Skillman, but we are hoping to work with members of the Stanford statistics and computer science departments, as well as our other Pangloss collaborators.
 
-## Work in progress, Plans
+## Work in progress, plans
+
+* **Summer 2015**: We have engineering work to do, in order to start analyzing weak lensing data. We will be doing this in the context of the small datasets we are acquiring for the H0LiCOW project - read more about [simple halo models for small weak lensing datasets here](https://github.com/drphilmarshall/Pangloss/wiki/Simple-Halo-Models-for-Small-Weak-Lensing-Datasets).
+
+***
 
 * **Giant Inference Options:** We have two inference methodologies in mind: importance sampling (as in the MBI weak lensing analysis, [Schneider et al 2014](http://arxiv.org/abs/1411.2608)), and [Approximate Bayesian Computation](https://github.com/drphilmarshall/ABC/issues/2) (which _may_ lend itself well to this problem). Some thinking and derivation is needed here: Tom, Matt and Phil are [working on this](https://github.com/drphilmarshall/Pangloss/issues/23), this spring.
 * **Mock Weak Lensing Catalogs:** We have Stefan's ray-traced shear and convergence maps for the Millenium Simulation: let's start by sampling these at galaxy positions with suitable density, and make mock catalogs of lensed ellipticity measurements. These will be the inputs to our mass model inferences.
@@ -26,4 +30,3 @@ Datasets we should be thinking about working on:
 * The Millennium Simulation - ray-tracing by Stefan Hilbert
 * The Dark Sky Simulations - ray-tracing by Matt Becker
 * The CFHTLenS weak lensing catalog, and the CFHTLS photo-z (and M*?) catalogs.
-
