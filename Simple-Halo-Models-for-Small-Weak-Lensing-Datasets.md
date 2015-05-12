@@ -1,10 +1,16 @@
-Summer 2015:  
+Notes in preparation for Summer 2015.  
 
 ## Goals:
 
-* Gain the ability to predict weak lensing data
-* Test the Pangloss halo model's ability to match the weak lensing data in a strong lens field
-* Test the resulting convergence predictions
+* Gain the ability to predict weak lensing data;
+* Test the Pangloss halo model's ability to match weak lensing data in a 40x40arcmin field;
+* Report to the H0LICOW group about prospects for analyzing the HE0435 weak lensing dataset.
+
+Stretch goals:
+
+* Be able to to simulate the analysis of sample weak lensing + photometric catalogs
+* Be able to compute the log probability of such a catalog given a halo model
+* Compare the resulting posterior predictive distributions for convergence, against the global PDF from the simple number counts procedure.
 
 ## Tasks:
 
@@ -17,7 +23,7 @@ Summer 2015:
 * Add a method to write out a mock ellipticity catalog given that set of halos (for functional testing).
 * Code up (as ellipticity catalog class methods) and investigate various diagnostic summary statistics, to see how well the halo model can reproduce the ray-traced weak lensing maps. Tangential ellipticity averaged in annuli, ellipticity correlation functions will both be interesting.
 
-The first three steps could be adapted to work with Matt's new mocks instead.
+The first three steps could be adapted to work with Matt's new mocks instead. Comparing Millennium with one or more different cosmology simulations is a long-standing goal of the H0LiCOW group.
 
 **2) Towards Hierarchical Inference with Weak Lensing Data**
 
@@ -25,5 +31,6 @@ The first three steps could be adapted to work with Matt's new mocks instead.
 * Upgrade Pangloss to draw interim N halo mass sample catalogs to match the Mstar and zp catalogs
 * Extend Pangloss to compute the log probability for the Mstar, zp and ellipticity catalog, given all the halo parameters. This log prob will depend on the current values of various hyper-parameters, so this task could be pretty involved) 
 * Compute log likelihood for each sample catalog, and use them to weight the Pangloss predictions of convergence at the lens analog position (at the centre of the field).
+* Compare with the results of an N45 number counts analysis
  
 
