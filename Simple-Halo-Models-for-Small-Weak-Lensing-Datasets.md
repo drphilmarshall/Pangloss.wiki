@@ -2,15 +2,17 @@ Notes in preparation for Summer 2015.
 
 ## Goals:
 
-* Gain the ability to predict weak lensing data;
-* Test the Pangloss halo model's ability to match weak lensing data in a 40x40arcmin field;
-* Report to the H0LICOW group about prospects for analyzing the HE0435 weak lensing dataset.
+* Generate simulated weak lensing (galaxy ellipticity catalog) data given full density field ray-traced convergence and shear maps.
+* Test the Pangloss halo model's ability to fit the (full density field ray-traced) weak lensing data in a 40x40arcmin Millennium Simulation (MS) field. If we know the halo positions, masses and redshifts, how well does this simple halo model (plus a simple void correction) fit the weak lensing data? We may need to test in multiple fields to increase our sensitivity.
+* Report to the H0LICOW group on our prospects for analyzing the HE0435 weak lensing dataset, and predicting the external convergence at the lens position, with Pangloss.
 
 Stretch goals:
 
-* Be able to to simulate the analysis of sample weak lensing + photometric catalogs
-* Be able to compute the log probability of such a catalog given a halo model
-* Compare the resulting posterior predictive distributions for convergence, against the global PDF from the simple number counts procedure.
+* Produce a set of "posterior" (ie from LSST) sampled weak lensing + photometric catalogs for a 40x40 arcmin MS field. These will have to be separated into foreground and background galaxies for now. The foreground galaxies will need stellar masses and redshifts: these objects are already treated by the code, but we'll need to upgrade the catalog book-keeping.
+* Write code to define a simple halo model, based on what is already there in Pangloss, that takes in hyper-parameters and generates halos attached to foreground galaxies.
+* Compute the log probability of the catalogs given the halo model. This is what we will need in future for inferring the hyper-parameters.
+* Compute posterior predictive distributions for convergence, assuming fixed hyper-parameters. 
+* Compare these with the PDF from the simple number counts procedure.
 
 ## Tasks:
 
