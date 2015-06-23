@@ -18,9 +18,9 @@ Stretch goals:
 
 **1) Weak Lensing Data Analysis Tools**
 
-* Select a Millennium Simulation analog lens galaxy, matched to HE0435 in lens redshift and velocity dispersion). Extract 40x40 arcmin shear and convergence maps, and galaxy catalog, centered on this Fake0435 object. 
-* Write Pangloss code to generate mock ellipticity catalogs, given the Fake0435 convergence and shear maps. These will assume random background source positions, ns = 10 galaxies/square arcmin, and zs = 1.6 for all sources. This is all Millennium Simulation specific, but ns and zs should be options. 
-* Produce a mock weak lensing catalog, using the ray-traced shear and convergence maps, for Fake0435, using this new code.
+* Select a Millennium Simulation analog lens galaxy, matched to HE0435 in lens redshift and velocity dispersion). Extract 40x40 arcmin shear and convergence maps, and galaxy catalog, centered on this Simulated HE0435 object. 
+* Write Pangloss code to generate mock ellipticity catalogs, given the SHE0435 convergence and shear maps. These will assume random background source positions, ns = 10 galaxies/square arcmin, and zs = 1.6 for all sources. This is all Millennium Simulation-specific, but ns and zs should be options. We'll need to upgrade Pangloss to work with a catalog class that we then sub-class for Millennium. (This is to make it easy for Matt to provide Dark Sky simulation data later.)
+* Produce a mock weak lensing catalog, using the ray-traced shear and convergence maps, for SHE0435, using this new code.
 * Extend the Pangloss Lightcone class with methods to predict the (reduced) shear at a given catalog of positions within its field, due to the halos in its field.
 * Add a method to write out a mock ellipticity catalog given that set of halos (for functional testing).
 * Code up (as ellipticity catalog class methods) and investigate various diagnostic summary statistics, to see how well the halo model can reproduce the ray-traced weak lensing maps. Tangential ellipticity averaged in annuli, ellipticity correlation functions will both be interesting.
