@@ -17,7 +17,7 @@ Although galaxies trace the matter distribution, they make up a small fraction o
 
 ***
 
-![Figure 1](https://github.com/drphilmarshall/Pangloss/blob/master/doc/figs/cosmos-darksky.png)
+![Figure 1](https://raw.githubusercontent.com/drphilmarshall/Pangloss/wl/doc/figs-wl/3Dmassmap_SDSIprop2014.png)
 _Figure 1: (Left) Mass map from the COSMOS survey (about 1/20000 of the sky), derived using currently available techniques from weak lensing by Massey et al (2007). (Zoom inset) A mass map from a simulation, showing what we expect to find in just a small subset of the volume depicted on the left, and how much more information is available if techniques can be improved (Figure made by Sam Skillman, based on the Dark Sky Simulation)._
 
 ***
