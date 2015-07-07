@@ -1,4 +1,8 @@
-Notes in preparation for Summer 2015.  
+Notes in preparation for Summer 2015.
+
+## Update 7/6/2015
+
+We are now able to plot convergence maps, shear maps, and foreground galaxy catalogs, as well as all three overlaid at once. Current work is to generate sufficient background sources that are uniformly distributed across the maps, each with an intrinsic shape and orientation. A short demo outlining the new features is given [here](https://github.com/drphilmarshall/Pangloss/blob/wl/demos/Update1.ipynb). For more detailed demos, check out the `\demos` folder [here](https://github.com/drphilmarshall/Pangloss/tree/wl/demos).
 
 ## Goals:
 
