@@ -9,7 +9,7 @@ This project was proposed to, and subsequently funded by, the Stanford Data Scie
 
 ## Summer 2015
 
-* **Weak Lensing Model Checking** Spencer has been leading the software engineering work needed in order for us to be able to start analyzing weak lensing data. You can see demos of this code in action here:
+* **Weak Lensing Model Checking** Spencer Everett is leading the software engineering work needed in order for us to be able to start analyzing weak lensing data. You can [read his final report here](https://github.com/drphilmarshall/Pangloss/blob/wl/doc/FinalPaper_SEverett.pdf), and browse the following demos of his code:
 
    * **Mock Weak Lensing Catalogs:** We have Hilbert et al's ray-traced shear and convergence maps for the Millenium Simulation: Spencer has sampled these at random galaxy positions to make mock catalogs of lensed background galaxy ellipticity measurements: see [this demo](). These catalogs will be the inputs to our mass model inferences.
 
@@ -19,12 +19,12 @@ This project was proposed to, and subsequently funded by, the Stanford Data Scie
 
 ## Future Plans
 
-* **Speed-ups:** We need to figure out the rate-limiting step and speed it up. Our guess is that it's the calculation of the shear, we propose looking into speeding this up by separating out the mass prefactor, truncating halos as close in as we dare, and tabulating the functions needed for the shear and convergence in clever ways.
+* **Speed-ups:** We need to figure out the rate-limiting step and speed it up. Our guess is that it's the calculation of the shear, we propose looking into speeding this up by separating out the mass prefactor, truncating halos as close in as we dare, and tabulating the functions needed for the shear and convergence in clever ways. For more discussion and some numbers, see [Spencer's report](https://github.com/drphilmarshall/Pangloss/blob/wl/doc/FinalPaper_SEverett.pdf).
 
 * **Distributed Computation:** We are undoubtedly going to need to large numbers of cores just to evaluate the likelihood for the hyper-parameters (since this involves a huge integral over the properties of all individual halos in the field). There are some brief notes on this [here](https://www.dropbox.com/s/t1tm1czxr5ndcgq/Joint%20Hierarchical%20Inference%20of%20the%20Galaxy-Halo%20Connection%20and%20Cosmology%20from%20Photometric%20and%20Weak%20Lensing%20Survey%20Data%2C%20Spring%202015.pdf?dl=0) but need some advice from some CS people about how to perform such a high throughput massively parallel calculation. The SLAC CS and LSST DM database groups could help a lot here!
 * **Including Groups and Clusters:** Perhaps starting from the output of an optical group and cluster finder, such as redMaPPer (Rozo, Rykoff et al) to improve the assignment of dark mass to the most massive collapsed objects. Repeating the simple tests of assuming known halo mass, known stellar mass, known richness etc will be important here.
 
-### Possible focused research projects:
+### Possible future research projects:
 
 * The Galaxy M*-Mhalo Relation
 * The Cluster Richness-Mhalo Relation
@@ -32,7 +32,7 @@ This project was proposed to, and subsequently funded by, the Stanford Data Scie
 * Strong Lens line of sight contamination
 * Cluster mass line of sight contamination
 
-### Datasets we should be thinking about working on:
+### Datasets we should be thinking about working on in future:
 
 * The Millennium Simulation - ray-tracing by Stefan Hilbert
 * The Dark Sky Simulations - ray-tracing by Matt Becker
