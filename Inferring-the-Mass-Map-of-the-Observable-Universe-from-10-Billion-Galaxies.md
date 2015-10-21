@@ -5,7 +5,23 @@ We are currently taking the first step in using all of this information in a gia
 
 ## SDSI 2014 Proposal
 
-This project was proposed to, and subsequently funded by, the Stanford Data Science Initiative as a small student project. You can read the proposal text [here](https://github.com/drphilmarshall/Pangloss/wiki/SDSI-2014-Proposal). The local proposal team consists of [Risa Wechsler (PI)](https://github.com/risahw), [Phil Marshall](https://github.com/drphilmarshall), [Matt Becker](https://github.com/beckermr) and [Sam Skillman](https://github.com/sskillman), but we are continuing to work with our other Pangloss collaborators (undergraduate research student [Spencer Everett](https://github.com/sweverett) and the code's original developer [Tom Collett](https://github.com/tcollett)), and in future hope to collaborate with members of the Stanford statistics and computer science departments, as well as computational scientists in the LSST Data Management team at  SLAC.
+This project was proposed to, and subsequently funded by, the Stanford 
+Data Science Initiative as a small student project. You can read the 
+proposal text 
+[here](https://github.com/drphilmarshall/Pangloss/wiki/SDSI-2014-Proposal). 
+The local proposal team consists of [Risa Wechsler 
+(PI)](https://github.com/risahw), [Phil 
+Marshall](https://github.com/drphilmarshall), [Matt 
+Becker](https://github.com/beckermr) and [Sam 
+Skillman](https://github.com/sskillman), but we are continuing to work 
+with our other Pangloss collaborators (undergraduate research student 
+[Spencer Everett](https://github.com/sweverett) and the code's original 
+developer [Tom Collett](https://github.com/tcollett)), and in future 
+hope to collaborate with members of the Stanford statistics and computer 
+science departments, as well as computational scientists in the LSST 
+Data Management team at SLAC. Check out [our 
+write-up](SDSI-Research-Brochure_October2015.v12.pdf) in the 2015 SDSI 
+Research Brochure!
 
 ## Summer 2015
 
