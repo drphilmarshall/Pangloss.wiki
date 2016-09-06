@@ -6,7 +6,7 @@ We are currently taking the first step in using all of this information in a gia
 
 ### Fall 2016
 
-* **Halo Inference:** Following [Spencer Everett's thesis work]((https://github.com/drphilmarshall/Pangloss/raw/pdf/doc/Thesis_SEverett.pdf)), the Pangloss code now computes the weak lensing log likelihood for a given set of halos. Now we need to plug that into a Bayesian inference, and sample the posterior PDF for both the halo masses and the model hyper-parameters. We'll start by looking at just the halo masses, at fixed model assumptions: the *mass mapping* problem. Some investigation of optimization and probabilistic catalogs will be needed.
+* **Halo Inference:** Following [Spencer Everett's thesis work](https://github.com/drphilmarshall/Pangloss/raw/pdf/doc/Thesis_SEverett.pdf), the Pangloss code now computes the weak lensing log likelihood for a given set of halos. Now we need to plug that into a Bayesian inference, and sample the posterior PDF for both the halo masses and the model hyper-parameters. We'll start by looking at just the halo masses, at fixed model assumptions: the *mass mapping* problem. Some investigation of optimization and probabilistic catalogs will be needed.
 
 * **Working with Databases:** Scaling the calculation up even to 40 sq arcmin fields will need us to reduce our memory loading and make use of multithreading / multiple cores. This means switching to storing data in databases. An opportunity here is to design the tables and their relational mappings to make the calculation efficient.  
 
