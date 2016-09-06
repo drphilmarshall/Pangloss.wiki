@@ -18,7 +18,7 @@ Spencer investigated the halo model's accuracy and computational feasibility in 
 
 ### Summer 2015
 
-* **Weak Lensing Model Checking** Spencer Everett led the software engineering work needed in order for us to be able to start analyzing weak lensing data. You can [read his final report here](https://github.com/drphilmarshall/Pangloss/blob/wl/doc/FinalPaper_SEverett.pdf), and browse the following demos of his code:
+* **Weak Lensing Model Checking** Spencer Everett led the software engineering work needed in order for us to be able to start analyzing weak lensing data. You can [read his final report here](https://github.com/drphilmarshall/Pangloss/raw/pdf/doc/FinalPaper_SEverett.pdf), and browse the following demos of his code:
 
    * **Mock Weak Lensing Catalogs:** We have Hilbert et al's ray-traced shear and convergence maps for the Millenium Simulation: Spencer sampled these at random galaxy positions to make mock catalogs of lensed background galaxy ellipticity measurements: see [this demo](https://github.com/drphilmarshall/Pangloss/blob/wl/demos/MockCatalogs.ipynb). These catalogs will be the inputs to our mass model inferences.
 
